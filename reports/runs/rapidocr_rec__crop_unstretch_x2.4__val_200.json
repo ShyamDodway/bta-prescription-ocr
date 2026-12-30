@@ -1,0 +1,41 @@
+{
+  "tag": "rapidocr_rec__crop_unstretch_x2.4",
+  "split": "val_200",
+  "preprocess": "crop_unstretch",
+  "aspect_boost": 2.4,
+  "meta": {
+    "model_family": "PP-OCRv4 (RapidOCR ONNX)",
+    "model_id": "rapidocr-onnxruntime (PP-OCRv4)",
+    "approx_params": "~10-15M (det+rec) / ~8M (rec)",
+    "elapsed_s": 15.86,
+    "ms_per_img": 79.3,
+    "peak_rss_mb": 151.9
+  },
+  "metrics_raw": {
+    "n_samples": 200,
+    "exact_match_norm": 0.095,
+    "exact_match_raw": 0.045,
+    "cer": 0.4249,
+    "mean_norm_edit_sim": 0.5948,
+    "wrong_real_med_rate": 0.005,
+    "oov_misspelling_rate": 0.9,
+    "abstain_rate": 0.0,
+    "coverage": 1.0,
+    "selective_accuracy": 0.095,
+    "dangerous_share_of_errors": 0.0055,
+    "dose_swap_rate": 0.01,
+    "safe_catch_rate": 0.995,
+    "safety_cost_per_sample": 0.95,
+    "safety_cost_no_dose_extra": 0.95,
+    "count_exact": 19,
+    "count_oov": 180,
+    "count_abstain": 0,
+    "count_wrong_real_med": 1,
+    "count_dose_swaps": 2,
+    "safety_cost_lambda_1": 0.905,
+    "safety_cost_lambda_2": 0.91,
+    "safety_cost_lambda_5": 0.925,
+    "safety_cost_lambda_10": 0.95,
+    "safety_cost_lambda_20": 1.0
+  }
+}

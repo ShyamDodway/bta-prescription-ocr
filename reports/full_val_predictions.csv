@@ -1,0 +1,667 @@
+Images,Text,norm,is_unseen,has_digit,has_lasa_d1,pred_a,pred_b,pred_a_naive,pred_a_safe,pred_dual,in_val_200
+P1120.jpg,Delfian,delfian,True,False,False,Detluh,DEBLACK,Deslor,Detluh,Detluh,True
+P1121.jpg,uliv,uliv,False,False,False,uliv,ULIV,uliv,uliv,uliv,False
+P1123.jpg,Paloxi,paloxi,False,False,False,Ploki,PROMI,Paloxi,Ploki,Ploki,False
+P1124.jpg,Domin,domin,False,False,False,Domiw,DOWN,Domin,Domin,Domin,True
+P1125.jpg,m-lucas 10,m-lucas 10,False,True,False,m-lnlon 11,M INCOM 10,m-lucas 10,m-lnlon 11,m-lnlon 11,False
+P1163.jpg,Zymet Pro,zymet pro,True,False,True,Zymet ho,24MM KMM,Zymet Pro,Zymet ho,Zymet ho,False
+P1166.jpg,Viglimet,viglimet,False,False,False,hgtim/,WITHIN,matima,hgtim/,hgtim/,True
+P1169.jpg,Dexter,dexter,False,False,False,Dexhc,DEXDE,dextac,Dexhc,Dexhc,False
+P1178.jpg,Algin,algin,False,False,True,At9/~,A19/~,atlin,At9/~,At9/~,False
+P1187.jpg,Dexter,dexter,False,False,False,Desphr,DEPART,Deslor,Desphr,Desphr,False
+P1189.jpg,Aislof max,aislof max,True,False,False,Aislepmop,MSLOP NOP,Aislof max,Aislepmop,Aislepmop,False
+P1195.jpg,Dexter,dexter,False,False,False,Deohe,DEX/B,Dexter,Deohe,Deohe,True
+P1200.jpg,Dexter,dexter,False,False,False,Dexhrc,DEPOTPE,dextac,Dexhrc,Dexhrc,False
+P1207.jpg,Dexter,dexter,False,False,False,eytr,DEXTEC,Nitr,eytr,eytr,False
+P1216.jpg,Telfro max,telfro max,False,False,True,Tei lo moe,TEL/NO MY,Telfro max,Tei lo moe,Tei lo moe,True
+P1219.jpg,Denixil,denixil,False,False,True,Lex?,DEMX17,Dexa,Lex?,Lex?,False
+P1225.jpg,Paloxi,paloxi,False,False,False,Puloxi,PALEXI,Paloxi,Paloxi,Paloxi,False
+P1228.jpg,Montene,montene,False,False,False,MonAeve,MOHINE,Montene,MonAeve,MonAeve,False
+P1234.jpg,uliv150,uliv150,True,True,True,ulivb,UNV I G,uliv,ulivb,ulivb,False
+P1245.jpg,Denixil,denixil,False,False,True,Denxi),DENIXII,Denixil,Denxi),Denixil,False
+P1255.jpg,Suzyme,suzyme,True,False,False,Su2yme,SULME,Suzyme,Su2yme,Su2yme,False
+P1257.jpg,Escilex 5,escilex 5,False,True,False,Eslilex S,ESLILEX S,Escilex 5,Eslilex S,Escilex 5,True
+P1259.jpg,Algin,algin,False,False,True,n/y',MYNO,Napryn,n/y',n/y',False
+P1270.jpg,Napro A Plus,napro a plus,False,False,False,Naho A ph,"NARN A PK,",Napro A Plus,Naho A ph,Naho A ph,True
+P1275.jpg,Escilex 5,escilex 5,False,True,False,Esc/rp s,ESQ/EM S,Escilex 5,Esc/rp s,Esc/rp s,False
+P1279.jpg,Calboral-DX,calboral-dx,True,False,True,Uallaly,UALLANLEY,Alfane,Uallaly,Uallaly,False
+P1281.jpg,Zymet Pro,zymet pro,True,False,True,Zymef Ro,2MMEF RCB,Zymef Pro,Zymef Ro,Zymef Pro,True
+P1284.jpg,Don A,don a,False,False,True,OA.,DEN-A.,Cap.,OA.,OA.,False
+P1286.jpg,Escilex,escilex,False,False,False,Esclex,ESCI/EX,Escilex,Escilex,Escilex,False
+P1287.jpg,m-lucas,m-lucas,False,False,False,m-/ncay,M-/MCOM,m-lucas,m-/ncay,m-/ncay,False
+P1295.jpg,Derolon,derolon,False,False,True,Demton,DAMPLED,Geoton,Demton,Demton,True
+P1300.jpg,Tab.calboral,tab.calboral,True,False,True,few. Calboral,TEND. CALBORAL,Tab. Calboral,few. Calboral,Tab. Calboral,False
+P1303.jpg,Tab. Naprosyn Plus,tab. naprosyn plus,True,False,False,Trb.Naprosy plnes,TAB. APPROSYN PLY,Tab. Naprosyn Plus,Trb.Naprosy plnes,Tab. Naprosyn Plus,True
+P1306.jpg,Tab. Neuro-B,tab. neuro-b,True,False,True,Tek.Nung,TEL. NEUNO-O,Tab.Neuro,Tek.Nung,Tek.Nung,False
+P1308.jpg,Tab. Amitip,tab. amitip,False,False,False,ee. Anlip1,TEL: AMUMP I,Tb. Anginta,ee. Anlip1,ee. Anlip1,False
+P1321.jpg,cap. Maxpro,cap. maxpro,False,False,False,TapMan po,GP MARRO,cap. Maxpro,TapMan po,TapMan po,True
+P1323.jpg,Tab. Don A,tab. don a,True,False,True,. Zn DvNA.,. 7N BNN A,5% dns,. Zn DvNA.,. Zn DvNA.,True
+P1324.jpg,xinc B,xinc b,False,False,True,xinC B,XIN E,xinc b,xinc b,xinc b,False
+P1327.jpg,Dexter,dexter,False,False,False,Dapoti,DEF TAX,Empofi,Dapoti,Dapoti,False
+P1344.jpg,replastw,replastw,False,False,False,naprastre,REPRENTED,Napa one,naprastre,naprastre,False
+P1349.jpg,xinc B,xinc b,False,False,True,xinc,XIN C B,xinc,xinc,xinc,False
+P1359.jpg,Neurolin,neurolin,False,False,False,Veunln,NEURLN,Vergon,Veunln,Veunln,False
+P1366.jpg,Tab. Neuro-B,tab. neuro-b,True,False,True,Teb. NeuroB,DES. REUND B,Tab. Neuro-B,Teb. NeuroB,Teb. NeuroB,False
+P1371.jpg,Tab. Cefotil plus,tab. cefotil plus,True,False,False,Taofflfo,TOTAL GOOD IN PERIO,Tab. Calbo,Taofflfo,Taofflfo,True
+P1373.jpg,Biscor max,biscor max,False,False,False,B'sIT mp,BASINT MOP,Esobest Mups,B'sIT mp,B'sIT mp,True
+P1388.jpg,Tb. Torax,tb. torax,True,False,False,ThTonuxi,TAX TORM,esonix,ThTonuxi,ThTonuxi,False
+P1392.jpg,Tb. Defrol,tb. defrol,True,False,False,Tb. Dethro,TS. DE-HO!,Tb. Defrol,Tb. Dethro,Tb. Dethro,False
+P1394.jpg,Calboral-Dx,calboral-dx,True,False,True,Cal bonw/0>,CALFORMENT,Calbo,Cal bonw/0>,Cal bonw/0>,True
+P1408.jpg,Nexum Mups,nexum mups,False,False,True,Sensuae liepy,SEMEUN LLP.,Ansulin,Sensuae liepy,Sensuae liepy,False
+P1410.jpg,relenten,relenten,False,False,False,lelenben,RELENTEN,relenten,lelenben,relenten,False
+P1412.jpg,cefotil plus,cefotil plus,False,False,False,ebR,CASH PER,Febun,ebR,ebR,False
+P1413.jpg,Nabu,nabu,True,False,False,Nabu,NABU,Nabu,Nabu,Nabu,False
+P1417.jpg,Beklo,beklo,False,False,False,Bcklo,BLK LO,Beklo,Beklo,Beklo,False
+P1421.jpg,Xinc-B,xinc-b,False,False,True,Xine-B,XINE-B,Xinc-B,Xinc-B,Xinc-B,False
+P1425.jpg,MaxPro,maxpro,False,False,True,MOgR,MOARD,mig,MOgR,MOgR,False
+P1433.jpg,Nabumet,nabumet,False,False,True,Nabunuf,NABUMET,Nabumef,Nabunuf,Nabunuf,True
+P1434.jpg,Calboral,calboral,False,False,False,Wel ol,NOL LOLL,Filwel Gold,Wel ol,Wel ol,False
+P1444.jpg,Dexter,dexter,False,False,False,Dec,DEPOT,Dexa,Dec,Dec,False
+P1446.jpg,Bisnen2.5,bisnen2.5,True,True,False,Lisren.J,AUTHMS,Bisnen2.5,Lisren.J,Lisren.J,True
+P1451.jpg,Sefra,sefra,False,False,False,Seba,SERA,Sefra,Seba,Sefra,False
+P1455.jpg,ubicore E,ubicore e,True,False,False,Ubiare E,VILLORE E,ubicore E,Ubiare E,ubicore E,True
+P1456.jpg,Sperm Core,sperm core,False,False,False,SpeimCare,SPEEM CRE,Sperm Core,SpeimCare,Sperm Core,False
+P1459.jpg,Napro A Plus,napro a plus,False,False,False,NaboAph,NAM A PL,Nabu pain,NaboAph,NaboAph,False
+P1462.jpg,xinc,xinc,False,False,False,x/,X/NC,p/c,x/,x/,False
+P1467.jpg,Deflacort,deflacort,False,False,False,Dettaon,DENROA,Ceftron,Dettaon,Dettaon,True
+P1471.jpg,Rohie,rohie,True,False,False,Lstip,PSTUP,Amitip,Lstip,Lstip,True
+P1473.jpg,Dexter,dexter,False,False,False,Deotc,DEPRE,dextac,Deotc,Deotc,False
+P1474.jpg,Etorix,etorix,False,False,False,Ehorix,ETHY,Etorix,Etorix,Ehorix,False
+P1495.jpg,Calboral Dx,calboral dx,False,False,True,CaNbont Dp,CALIONEDP,Calboral Dx,CaNbont Dp,CaNbont Dp,True
+P1496.jpg,Prindof,prindof,False,False,True,Pinssp,PINSP,ponsal,Pinssp,Pinssp,False
+P1499.jpg,Tnplwpln,tnplwpln,True,False,False,mMuMl,"TMPM PL,",Megulol,mMuMl,mMuMl,True
+P1506.jpg,Flexinor,flexinor,True,False,False,tRexinor,FURTAINOR,Flexinor,tRexinor,tRexinor,True
+P1510.jpg,Dexter 30,dexter 30,True,True,True,Dxbe 70,DEXEC TO,Dexter 30,Dxbe 70,Dxbe 70,False
+P1516.jpg,Dexter 60,dexter 60,False,True,True,Derohe b0,DRYPER 60,Neurolin 10,Derohe b0,Derohe b0,False
+P1518.jpg,Etorix,etorix,False,False,False,thmx,ETHY,temo,thmx,thmx,True
+P1524.jpg,Calboral D,calboral d,False,False,True,(allotab,CALLOKS D,Calboral,(allotab,(allotab,True
+P1525.jpg,Hemorif,hemorif,True,False,False,Hlemerif,HEMONF,Hemorif,Hlemerif,Hemorif,False
+P1535.jpg,Radiflex,radiflex,False,False,False,naskhw,RASHIP,Nasal,naskhw,naskhw,False
+P1536.jpg,Gabastar,gabastar,True,False,False,Gabashr,GRABASKY,Gabastar,Gabashr,Gabashr,True
+P1545.jpg,Dexter 60,dexter 60,False,True,True,Denhe 6o,DEF/C 60,Dexter 60,Denhe 6o,Denhe 6o,False
+P1551.jpg,Bisoren 5,bisoren 5,False,True,False,Bi'soren S,DISCOUNT S,Bisoren 5,Bi'soren S,Bi'soren S,False
+P1553.jpg,Neurolin,neurolin,False,False,False,Nenln,NEUML'N,Gerlon,Nenln,Nenln,False
+P1556.jpg,Nitrocontive,nitrocontive,True,False,False,Nitocontie,WITHCOMFINE,Nitrocontive,Nitrocontive,Nitrocontive,True
+P1557.jpg,Rosu 10,rosu 10,False,True,False,Pasu10,ROSU 10,Rosu 10,Pasu10,Rosu 10,False
+P1571.jpg,Nexemig,nexemig,True,False,False,Nelm7,N/ELMM(T,Delfmz,Nelm7,Nelm7,True
+P1597.jpg,Arth ATS,arth ats,True,False,False,Am ATS,AM A TS,Arth ATS,Am ATS,Am ATS,False
+P1598.jpg,m-lucas 10,m-lucas 10,False,True,False,m-/ncon 10,M-LUCON 10,m-lucas 10,m-/ncon 10,m-lucas 10,False
+P1601.jpg,Neurolin CR,neurolin cr,True,False,False,Muml'n cl,N/EMLIN CR,Neurolin CR,Muml'n cl,Muml'n cl,False
+P1602.jpg,Escilex,escilex,False,False,False,Esli/ex,ESLILEX,Escilex,Esli/ex,Escilex,True
+P1612.jpg,TAB. BEKLO,tab. beklo,False,False,False,·m·BEkLD,: RM . BEIALO,Beklo,·m·BEkLD,·m·BEkLD,True
+P1626.jpg,Nuvifer,nuvifer,False,False,False,Nuvifer,ARTIFER,Nuvifer,Nuvifer,Nuvifer,False
+P1643.jpg,Calcor-D,calcor-d,False,False,True,calLorD,COLLORD,Calcor-D,calLorD,calLorD,False
+P1647.jpg,Naprox,naprox,False,False,False,My,NOPXX,tomy,My,My,False
+P1654.jpg,Acliz Plus,acliz plus,True,False,False,Aeli2 Pus,ADJ2 PLUS,Acliz Plus,Aeli2 Pus,Aeli2 Pus,True
+P1655.jpg,N-Max,n-max,False,False,False,N-MaX,N-MAX,N-Max,N-Max,N-Max,False
+P1658.jpg,Es,es,True,False,False,二≤,ES,Es,二≤,二≤,False
+P1665.jpg,Filoter,filoter,True,False,True,nojes,FINE/EX,Normens,nojes,nojes,False
+P1667.jpg,Montene,montene,False,False,False,Monfere,MAN/ERC,Montene,Monfere,Monfere,False
+P1670.jpg,Creston,creston,True,False,False,Cxestn,CRESPON,Creston,Cxestn,Creston,False
+P1671.jpg,Denixil,denixil,False,False,True,Dlevx,DEVX11,flemex,Dlevx,Dlevx,False
+P1675.jpg,Calcor-D,calcor-d,False,False,True,,CALLB8-D,,,,False
+P1685.jpg,Esotid Mups(zx),esotid mups(zx),True,False,False,Fsorid Muptlu),FSOHD MUP(%),Esotid Mups(zx),Fsorid Muptlu),Fsorid Muptlu),False
+P1687.jpg,Vildamet,vildamet,False,False,False,Lildanel,NIANEY,Vildamet,Lildanel,Lildanel,False
+P1688.jpg,Empofi,empofi,False,False,False,Enpot,OFFOT:,Eggcot,Enpot,Enpot,True
+P1697.jpg,Inxo-A,inxo-a,True,False,False,.Tn-A,. TAX - 4,Don-A,.Tn-A,.Tn-A,False
+P1704.jpg,Delfxz,delfxz,True,False,True,D.eihnL,D.EL.,Delfnj,D.eihnL,D.eihnL,False
+P1705.jpg,xyril,xyril,False,False,False,Xyr'/.,X78/,xyril,Xyr'/.,Xyr'/.,False
+P1710.jpg,tomy,tomy,True,False,True,Tomy.,TOMY,tomy,Tomy.,Tomy.,False
+P1714.jpg,Deflacort,deflacort,False,False,False,Debtecy,DEBLACK,dextac,Debtecy,Debtecy,False
+P1721.jpg,Gerfon,gerfon,False,False,True,qeslog,GEATRO,Deslor,qeslog,qeslog,False
+P1732.jpg,Estes,estes,False,False,False,st,ESHJ,Anset,st,st,False
+P1733.jpg,E-vit,e-vit,False,False,False,,E-W,,,,False
+P1749.jpg,viscxywgxne,viscxywgxne,True,False,False,wiseragine,VISCEYAGENE,Cefaxine,wiseragine,wiseragine,False
+P1756.jpg,Hermoquf,hermoquf,True,False,False,meput,"HYMOPY,",Medi Plus,meput,meput,False
+P1763.jpg,coxe,coxe,True,False,False,Conel,CODE,Comet,Conel,Conel,False
+P1779.jpg,Zymef Pro,zymef pro,False,False,True,tymefo,DMMET K,Zymef,tymefo,tymefo,False
+P1781.jpg,Dexter,dexter,False,False,False,Dextrc,DESITED,dextac,dextac,Dextrc,True
+P1792.jpg,Ginoba,ginoba,True,False,False,Ginba,LLIN DBA,Ginoba,Ginoba,Ginoba,False
+P1800.jpg,Cildip,cildip,False,False,False,Cilelip,CHICRIP,Cildip,Cilelip,Cilelip,False
+P1819.jpg,m-lucas,m-lucas,False,False,False,m-Iuca,M-INCO,m-lucas,m-Iuca,m-Iuca,False
+P1831.jpg,Zymef,zymef,False,False,True,Zymex,DYME F,Zymef,Zymex,Zymef,True
+P1833.jpg,Dexter,dexter,False,False,False,Dexfc,DESCFO,dextac,Dexfc,Dexfc,False
+P1843.jpg,Vildamet,vildamet,False,False,False,Lldawel,W/LAWAY,Vildamet,Lldawel,Lldawel,False
+P1846.jpg,Calboral,calboral,False,False,False,Cai,COUPON,cap,Cai,Cai,False
+P1848.jpg,mig,mig,False,False,True,m),~17,mig,m),m),False
+P1852.jpg,Xinc B,xinc b,False,False,True,xinCB,XINCB,xinc b,xinCB,xinCB,False
+P1854.jpg,Dexter,dexter,False,False,False,Deohc,BEFORE,dextac,Deohc,Deohc,False
+P1862.jpg,Asynta,asynta,False,False,False,ASyntz,ASYNH,Asynta,Asynta,Asynta,True
+P1870.jpg,Dexter,dexter,False,False,False,Dershr,DESCRIP,denvar,Dershr,Dershr,False
+P1876.jpg,Dexter,dexter,False,False,False,Dexb,DEXOR,Dexa,Dexb,Dexb,True
+P1878.jpg,Bisoren,bisoren,False,False,False,BsoLn,RELOPEN,Solon,BsoLn,BsoLn,False
+P1888.jpg,Nexum,nexum,False,False,False,Nexuw,NEWW,Nexum,Nexum,Nexuw,True
+P1891.jpg,Fenadin,fenadin,False,False,False,fenasn,FEHASN,Fenadin,fenasn,fenasn,False
+P1892.jpg,Fenadin,fenadin,False,False,False,fenasn,FEHASN,Fenadin,fenasn,fenasn,False
+P1894.jpg,Bilan,bilan,False,False,False,B3/ew,BILLA,blomen,B3/ew,B3/ew,True
+P1904.jpg,Empofi,empofi,False,False,False,Eintol,EMPOT,Histol,Eintol,Eintol,True
+P1913.jpg,Neobion,neobion,False,False,False,Ncob'm,NEOB'M,Nonum,Ncob'm,Ncob'm,False
+P1923.jpg,Paloxi,paloxi,False,False,False,puleni,PALEN,Paloxi,puleni,puleni,True
+P1929.jpg,Algin,algin,False,False,True,Afir,APINT,afix,Afir,Afir,False
+P1930.jpg,Lubilax,lubilax,False,False,False,Lb:/ox,UN/BILOX,Lelox,Lb:/ox,Lb:/ox,False
+P1946.jpg,Tab Cordca,tab cordca,True,False,False,"T, Cordcael",ON COTEL,Tab Cordca,"T, Cordcael","T, Cordcael",False
+P1947.jpg,Maxpro,maxpro,False,False,True,Mapxyot,MAPP&OT,maxdol,Mapxyot,Mapxyot,False
+P1953.jpg,Empofi,empofi,False,False,False,Empot,EMPOT:,Empofi,Empot,Empofi,False
+P1964.jpg,Radiflex Plus,radiflex plus,True,False,False,Na&bhy Ph,"CASBPER PL,",gaba p,Na&bhy Ph,Na&bhy Ph,True
+P1980.jpg,Delfmz,delfmz,False,False,True,Del baz.,DEL KA2,Delfian,Del baz.,Del baz.,True
+P1986.jpg,Napa,napa,False,False,False,NaPu,NAPU,Nabu,NaPu,NaPu,False
+P2006.jpg,Nexum mups 20,nexum mups 20,False,True,False,NepmmS,NEXT MEX,Neptor,NepmmS,NepmmS,True
+P2011.jpg,Zovic Gold,zovic gold,False,False,False,Dovic G0P,2MIL GDC,Zovic Gold,Dovic G0P,Dovic G0P,False
+P2035.jpg,Napa extra,napa extra,False,False,False,Mrk uyha,NTH PKN,Rosuva,Mrk uyha,Mrk uyha,True
+P2038.jpg,Nexum,nexum,False,False,False,>,NYN :,Es,>,>,True
+P2060.jpg,Delfrz,delfrz,False,False,True,Det ba4,DELRM,Delfian,Det ba4,Det ba4,False
+P2063.jpg,Hepeximin,hepeximin,True,False,False,Hepaxinin,HKPSYNW,Hepeximin,Hepaxinin,Hepaxinin,True
+P2065.jpg,Nexum mups 20,nexum mups 20,False,True,False,Nupviw mwps)0,NET ON NO,nexe mups,Nupviw mwps)0,Nupviw mwps)0,False
+P2067.jpg,Arth A max,arth a max,False,False,True,An.Kmp.,AM AMOUNT,Anitip,An.Kmp.,An.Kmp.,True
+P2068.jpg,Radiflex Plus,radiflex plus,True,False,False,Na&Ho Ph,"AAA-HEX PL,",Naprox plus,Na&Ho Ph,Na&Ho Ph,False
+P2079.jpg,Reelife,reelife,False,False,True,Meelif,NEEDED,Reelife,Meelif,Meelif,False
+P2083.jpg,Dexter,dexter,False,False,False,Dlexlrc,DEXKC,Dexlor,Dlexlrc,Dlexlrc,False
+P2089.jpg,Protio,protio,False,False,False,Rob'o,R0670,Protio,Rob'o,Rob'o,False
+P2098.jpg,Radiflex Plus,radiflex plus,True,False,False,nusfiprh,"REFUPER PL,",Esipram,nusfiprh,nusfiprh,False
+P2100.jpg,Salost Dx,salost dx,True,False,False,Sulost on.,SUUST DR.,Salost Dx,Sulost on.,Sulost on.,False
+P2104.jpg,vigorex,vigorex,False,False,False,Vigerep,THANK UP,vigorex,Vigerep,Vigerep,False
+P2131.jpg,Dexter,dexter,False,False,False,Dextac,PERTAL,dextac,dextac,dextac,False
+P2135.jpg,Flv,flv,True,False,False,PL,PM,PG,PL,PL,True
+P2138.jpg,Merdir,merdir,True,False,True,mendin_',MENDIN :,Merdin,mendin_',mendin_',True
+P2153.jpg,Baemax,baemax,False,False,True,Baemay,ROUNDY,Baemax,Baemax,Baemay,False
+P2156.jpg,todef,todef,True,False,True,f,: CODE,Flv,f,f,False
+P2165.jpg,Nexe,nexe,False,False,False,nexe,NEXE,nexe,nexe,nexe,False
+P2170.jpg,Telmidip,telmidip,True,False,False,lelmid'p,TELMI DIP,Telmidip,lelmid'p,Telmidip,False
+P2184.jpg,N-MAX,n-max,False,False,False,.>>x,. N-MAX,afix,.>>x,.>>x,True
+P2191.jpg,Rolac,rolac,False,False,False,..Rdae.,REAL,Vildamet,..Rdae.,..Rdae.,False
+P2192.jpg,Ebastin,ebastin,True,False,False,Elhahh,CLARK,telcard,Elhahh,Elhahh,False
+P2201.jpg,Calcor-D,calcor-d,False,False,True,calcor-D,CELCOY-D,Calcor-D,Calcor-D,Calcor-D,False
+P2240.jpg,Zesup,zesup,False,False,True,?SLP.,2EMP.,Cap.,?SLP.,?SLP.,False
+P2243.jpg,Neuro-B,neuro-b,False,False,True,Newru.B,. NETU- 3,Neuro B,Newru.B,Newru.B,False
+P2253.jpg,Fenix-V,fenix-v,False,False,True,Fenxrv,PERIX-V,Fenix-V,Fenxrv,Fenxrv,False
+P2256.jpg,Neuro-B,neuro-b,False,False,True,.Meuro-b,:WEUYO-B,Neuro-B,.Meuro-b,Neuro-B,False
+P2268.jpg,Fossical D,fossical d,False,False,False,. FossicαQ D,. FOSTICAL D,Fossical D,. FossicαQ D,Fossical D,False
+P2297.jpg,Anitip,anitip,False,False,True,Amih'p,AWH'P,Amitip,Amih'p,Amih'p,True
+P2302.jpg,Rephaston,rephaston,True,False,False,Rephason-,:RPHASTON-,Rephaston,Rephason-,Rephaston,False
+P2304.jpg,Rex,rex,False,False,False,Rex,REFZ,Rex,Rex,Rex,False
+P2307.jpg,Zimax,zimax,False,False,False,Limgo,2IMQV,migo,Limgo,Limgo,False
+P2319.jpg,Neuro-B,neuro-b,False,False,True,Ze10,NEWNO-G,Zenup,Ze10,Ze10,False
+P2321.jpg,Microgest,microgest,False,False,False,Mienge,. MICROGEN,Minnate,Mienge,Mienge,False
+P2322.jpg,Fenix-V,fenix-v,False,False,True,fan'x- V,PAX'X-V,Fenix-V,fan'x- V,fan'x- V,False
+P2340.jpg,Calcor-D,calcor-d,False,False,True,CaCor -D,CALCOY -D,Calcor-D,CaCor -D,Calcor-D,True
+P2341.jpg,Fenix-V,fenix-v,False,False,True,Fenp -V,FEMP-V,Fenix-V,Fenp -V,Fenp -V,False
+P2348.jpg,Motigut,motigut,False,False,False,Motigut,MOTigUT,Motigut,Motigut,Motigut,True
+P2350.jpg,X-ray,x-ray,True,False,False,X-nay,X-NOM,X-ray,X-ray,X-nay,False
+P2358.jpg,Fixgut,fixgut,False,False,False,hixgut,PIXGET,fixgut,fixgut,fixgut,False
+P2364.jpg,Maxima,maxima,False,False,True,maxima,MAGIMA,Maxima,Maxima,Maxima,False
+P2370.jpg,Itokine 50,itokine 50,True,True,False,， Itokive JO,. ITOXINE 30,Itokine 50,， Itokive JO,Itokine 50,False
+P2372.jpg,Dueblock 5,dueblock 5,True,True,False,DuoLlocK 6,DUOLLOCK 6,Dueblock 5,DuoLlocK 6,DuoLlocK 6,False
+P2373.jpg,Nexe mups,nexe mups,False,False,True,Nexemupo.,NEXE MUNO.,nexe mups,Nexemupo.,Nexemupo.,False
+P2376.jpg,Trocar SR,trocar sr,True,False,False,Tooler sk?,TROLEY SR :,Trocar SR,Tooler sk?,Tooler sk?,True
+P2385.jpg,DDR 30,ddr 30,True,True,False,DDR 30,DDR 30,DDR 30,DDR 30,DDR 30,False
+P2393.jpg,Flemex Plus,flemex plus,True,False,False,Fluneys Duo,FILMEN DVD,Flenex Dew,Fluneys Duo,Fluneys Duo,False
+P2398.jpg,Voltalin,voltalin,False,False,False,Voltai,VOLT-MY,Voltalin,Voltai,Voltai,False
+P2402.jpg,Ultrox,ultrox,True,False,False,U/mox,ULHOX,Ofmox,U/mox,U/mox,False
+P2405.jpg,Indevex,indevex,True,False,True,Indever,INDEVER,Indever,Indever,Indever,False
+P2408.jpg,Clavutil,clavutil,False,False,False,Clavutil,CLAVUTII,Clavutil,Clavutil,Clavutil,False
+P2414.jpg,Voltalin,voltalin,False,False,False,. Vo/talin,. VO HALIN,Voltalin,. Vo/talin,Voltalin,False
+P2416.jpg,Napa,napa,False,False,False,Napa,NAPA,Napa,Napa,Napa,False
+P2417.jpg,Cefaclav,cefaclav,False,False,True,Cefaclav,CATOCLOV,Cefaclav,Cefaclav,Cefaclav,True
+P2418.jpg,A-Flux,a-flux,False,False,False,A-Flux,A-FIVX,A-Flux,A-Flux,A-Flux,False
+P2426.jpg,Fasopen,fasopen,True,False,True,Fanopen,PAROPCH,fanopen,fanopen,fanopen,True
+P2431.jpg,Clonapex,clonapex,False,False,False,Clomap ey.,"CLOHAP-EX,",clonapex,Clomap ey.,Clomap ey.,True
+P2438.jpg,Napa one,napa one,False,False,False,Nlapa One,NAPA ONE,Napa one,Napa one,Napa one,False
+P2439.jpg,Fixgut 10,fixgut 10,True,True,False,Fixgut10,FIXGET 10,Fixgut 10,Fixgut 10,Fixgut 10,False
+P2442.jpg,Nexe,nexe,False,False,False,Nexe,NEXT,nexe,nexe,nexe,False
+P2447.jpg,Momvit,momvit,True,False,False,Momvit,MOM VIA,Momvit,Momvit,Momvit,False
+P2453.jpg,Nitro-SR,nitro-sr,True,False,False,n-B,AINN -80,Nabu,n-B,n-B,True
+P2454.jpg,Rosetor,rosetor,True,False,False,Ralet,ROLETON,Iracet,Ralet,Ralet,True
+P2456.jpg,Montelukast,montelukast,False,False,False,Monkin-,MONELN,Montinex,Monkin-,Monkin-,False
+P2457.jpg,Alatrol,alatrol,False,False,False,Aatel,ALK.L,Alatrol,Aatel,Aatel,False
+P2466.jpg,Tryptin,tryptin,False,False,True,:TnyPlin,: TAYPIN,Tryptin,:TnyPlin,:TnyPlin,False
+P2471.jpg,Rexrisx-SR,rexrisx-sr,True,False,False,Renenins,RETURNS-SQ -,Relenfn,Renenins,Renenins,True
+P2477.jpg,Todet,todet,True,False,True,def,TOTAL,todef,def,def,False
+P2480.jpg,Bilfast,bilfast,False,False,True,Bilfagt,GST0391,Bilfast,Bilfagt,Bilfagt,True
+P2485.jpg,Doxicap,doxicap,False,False,True,Doxicap,DOKICA,Doxicap,Doxicap,Doxicap,True
+P2490.jpg,Calboral-D,calboral-d,False,False,True,calbo-D,CALDO-D,Calbo-D,Calbo-D,Calbo-D,False
+P2493.jpg,Neuro-B,neuro-b,False,False,True,Neunb,NEW80-B,Neuro B,Neunb,Neunb,True
+P2494.jpg,Lelox,lelox,True,False,False,Lelr,LELOR,Lecor,Lelr,Lelr,True
+P2507.jpg,Aristovit,aristovit,False,False,False,Anishovil.,ANSFOVI-,Aristovit,Anishovil.,Anishovil.,False
+P2513.jpg,Coralcal-D,coralcal-d,False,False,False,CouRen X D,CONFLOALD,coral rd,CouRen X D,CouRen X D,False
+P2514.jpg,PG,pg,False,False,False,PG !,PG :,PG,PG !,PG !,True
+P2523.jpg,Texit,texit,False,False,True,Tex:+,TEXIT,texit,Tex:+,texit,False
+P2532.jpg,Frulac,frulac,False,False,False,Frulae,FFULLE,Frulac,Frulac,Frulac,False
+P2537.jpg,Texit,texit,False,False,True,Ten?4,TRNT+,tajenta,Ten?4,Ten?4,True
+P2552.jpg,Hot Compression,hot compression,True,False,False,Hot Ompesion.,HOT COMPRESSION.,Hot Compression,Hot Ompesion.,Hot Compression,False
+P2557.jpg,Kibac,kibac,True,False,False,Kilbac,LGLBAC,Kibac,Kibac,Kibac,False
+P2559.jpg,Roxadex,roxadex,False,False,False,Roxadee,RXADEX,Roxadex,Roxadex,Roxadex,False
+P2568.jpg,Bilaxe,bilaxe,False,False,True,Bilaxe,BILLAXE,bilaxe,bilaxe,bilaxe,True
+P2578.jpg,Indo,indo,False,False,False,Txds,JOA,texit,Txds,Txds,True
+P2605.jpg,Esotid,esotid,False,False,True,Eiot'd.,ETORIC:,Esotid,Eiot'd.,Eiot'd.,True
+P2639.jpg,Ceevit,ceevit,False,False,False,Cuvit,CASHIT,ceevit,Cuvit,Cuvit,False
+P2640.jpg,Napa One,napa one,False,False,False,pgone,NAPA ONE,Pronex,pgone,Napa one,True
+P2642.jpg,Omidon,omidon,False,False,False,Oribon,ONION,Omidon,Oribon,Omidon,False
+P2652.jpg,Rotalac,rotalac,False,False,False,Rotaloc,RATOLDC :,Rotalac,Rotalac,Rotalac,False
+P2669.jpg,Duracef,duracef,False,False,False,Dvracef,DURAGE @,Duracef,Duracef,Duracef,False
+P2689.jpg,Esoral,esoral,False,False,False,Fsonal,EMONAL,Esoral,Fsonal,Fsonal,True
+P2715.jpg,Actilac,actilac,False,False,False,Actilae,ACHLOE,Actilac,Actilac,Actilac,False
+P2720.jpg,Furocef,furocef,False,False,False,Iwtocek,FWTOCE,Microcef,Iwtocek,Iwtocek,False
+P2729.jpg,Roclav,roclav,False,False,False,RoclaV,ROCLAV,roclav,roclav,roclav,True
+P2735.jpg,Esomax,esomax,False,False,True,ESmeX,FSMMIX,esmax,esmax,ESmeX,False
+P2754.jpg,Napa One,napa one,False,False,False,Napa CGhe,NAPA ONE,Napa one,Napa CGhe,Napa one,False
+P2755.jpg,Tory,tory,False,False,True,.TY,. TORY,GTN,.TY,.TY,False
+P2764.jpg,Nexe,nexe,False,False,False,Nexe,NEXE,nexe,nexe,nexe,True
+P2770.jpg,Ceevit,ceevit,False,False,False,Cee~it,CECVIT,ceevit,ceevit,ceevit,False
+P2782.jpg,Texit,texit,False,False,True,Teolt,TOTAL1-,texit,Teolt,Teolt,True
+P2784.jpg,Napa,napa,False,False,False,Napa.,NAP4 :,Napa,Napa.,Napa.,False
+P2786.jpg,Oricef,oricef,False,False,False,Oricef,OFFICEF,Oricef,Oricef,Oricef,False
+P2789.jpg,Torax,torax,False,False,True,TorceX.,TAXAX,Torex,TorceX.,TorceX.,False
+P2799.jpg,Top,top,False,False,False,To P :,TOP :,Top,To P :,To P :,False
+P2806.jpg,Fixgut,fixgut,False,False,False,Fixgur,PINPOF,fixgut,fixgut,Fixgur,True
+P2808.jpg,Furoclav,furoclav,False,False,False,"Fuanvclay,",FUNDCLAY,Fuclav,"Fuanvclay,","Fuanvclay,",False
+P2820.jpg,Cildip,cildip,False,False,False,Cilelip,CHICRIP,Cildip,Cilelip,Cilelip,False
+P2824.jpg,Anadol,anadol,False,False,False,Anadel,ANAJOR,Anadol,Anadol,Anadol,False
+P2829.jpg,Clofenal,clofenal,False,False,False,clofenae,CLEAR NAME,Clofenal,Clofenal,Clofenal,True
+P2835.jpg,Nexum,nexum,False,False,False,MexuM,WTXMM,Nexum,Nexum,MexuM,False
+P2848.jpg,Filmet,filmet,False,False,False,FILMET,FILMET,Filmet,Filmet,Filmet,False
+P2850.jpg,Algin,algin,False,False,True,: ALGIN,: ALGIN,Algin,: ALGIN,Algin,True
+P2853.jpg,Tyclav,tyclav,False,False,False,Tielar,TYELON,telcard,Tielar,Tielar,True
+P2855.jpg,Triolon,triolon,True,False,False,Tno lor,THD LEY,Cetinol forte,Tno lor,Tno lor,False
+P2863.jpg,Flugal,flugal,False,False,False,fuuqal!,PUGGAL :,Flugal,fuuqal!,fuuqal!,True
+P2877.jpg,Aristovit,aristovit,False,False,False,Anishovil.,ANSFOVI-,Aristovit,Anishovil.,Anishovil.,False
+P2880.jpg,Calcor-D,calcor-d,False,False,True,eD,CALCOP D,Es,eD,eD,False
+P2900.jpg,Calcor-D,calcor-d,False,False,True,LalCor-D,: CALLOR D,Calcor-D,LalCor-D,Calcor-D,False
+P2905.jpg,Folzin-Cl,folzin-cl,False,False,False,Col2in -U,FOI&IN -U,Voltalin -D,Col2in -U,Col2in -U,False
+P2907.jpg,Dexilend,dexilend,False,False,False,Derilend,DETAILED,Dexilend,Dexilend,Dexilend,False
+P2916.jpg,Flugal,flugal,False,False,False,fluga!,PLUGABLE,Flugal,Flugal,Flugal,False
+P2921.jpg,Algin,algin,False,False,True,Aigro,AIQ20,migo,Aigro,Aigro,True
+P2950.jpg,Calboral D,calboral d,False,False,True,Lalboral-,CAL BOXCL,Calboral-D,Lalboral-,Lalboral-,True
+P2953.jpg,Barbit,barbit,False,False,False,Bagoif,GSTDIT,Barbit,Bagoif,Bagoif,False
+P2962.jpg,Neuro-B,neuro-b,False,False,True,Neuno,NETNO,Neso,Neuno,Neuno,True
+P2965.jpg,Montene,montene,False,False,False,Monene,MOTHERR,Montene,Montene,Montene,False
+P2971.jpg,Rephaston,rephaston,True,False,False,Rephaston.,REPRASION:,Rephaston,Rephaston,Rephaston,True
+P2981.jpg,Novelon Lite,novelon lite,False,False,True,Novelon ule',NOVELON URE:,Novelon Lite,Novelon ule',Novelon Lite,False
+P2982.jpg,Aristovit-B,aristovit-b,False,False,True,Anishui,AMOUNT -0,Aristovit,Anishui,Anishui,False
+P2986.jpg,Neuro-B,neuro-b,False,False,True,Nexn-G,NEWYO-O,Nexemig,Nexn-G,Nexn-G,True
+P2987.jpg,Amitip,amitip,False,False,True,Amihp,AMTHP,Amitip,Amihp,Amitip,True
+P2994.jpg,Nexum,nexum,False,False,False,Nexcem‘,NEXLEM :,nexe,Nexcem‘,Nexcem‘,False
+P3007.jpg,Frulac,frulac,False,False,False,"""oulue","""""TOVALUE :",neclufe,"""oulue","""oulue",True
+P3013.jpg,D-Rise,d-rise,False,False,False,D- RISE,D-RISE,D-Rise,D-Rise,D-Rise,False
+P3018.jpg,Algin,algin,False,False,True,Agin,A1920,Algin,Agin,Agin,False
+P3022.jpg,Esprazo,esprazo,False,False,True,espatn,ESPRAIN,Esprazo,espatn,espatn,False
+P3024.jpg,Neuro-B,neuro-b,False,False,True,Neuno,NELUD-G,Neso,Neuno,Neuno,False
+P3027.jpg,Neuro-B,neuro-b,False,False,True,NlunB,NOUND G,Nalbun,NlunB,NlunB,False
+P3034.jpg,Zesup,zesup,False,False,True,2a(,. 2E/OLD,K2cal,2a(,2a(,False
+P3052.jpg,Flugal,flugal,False,False,False,flugau,FLUGAU,Flugal,Flugal,Flugal,False
+P3054.jpg,Don-A,don-a,False,False,True,Do,DO9 - A,Drop,Do,Do,True
+P3060.jpg,Neuro-B,neuro-b,False,False,True,Neune,NEW 8PK,nexe,Neune,Neune,False
+P3062.jpg,Anitip,anitip,False,False,True,Anr'h'P,AM'H'P,Anitip,Anr'h'P,Anr'h'P,True
+P3067.jpg,Calcor-D,calcor-d,False,False,True,ceCr-D,CELCOY-D,Cefrid,ceCr-D,Calcor-D,True
+P3069.jpg,Neuro-B,neuro-b,False,False,True,Neuno-β,NEWO-G,Neuro-B,Neuno-β,Neuno-β,True
+P3073.jpg,Calcor-D,calcor-d,False,False,True,Calco -D,CALCOT - D,Calcor-D,Calco -D,Calcor-D,False
+P3080.jpg,Ofran,ofran,False,False,False,ofrun,OF OAT,Ofran,Ofran,Ofran,False
+P3087.jpg,Zesup,zesup,False,False,True,?S,2EMP :,Es,?S,?S,False
+P3092.jpg,Fremit,fremit,True,False,False,"frennit,",FRENMER :,Frenxit,"frennit,","frennit,",True
+P3093.jpg,Nexum,nexum,False,False,False,Nexm,NEXTUM,Nexum,Nexm,Nexum,True
+P3095.jpg,Algin,algin,False,False,True,Aigeh,AIGEN,high,Aigeh,Aigeh,True
+P3101.jpg,Ceftriaxone,ceftriaxone,False,False,False,@flrairou,CHITERCKING,Alatrol,@flrairou,@flrairou,False
+P3116.jpg,Lumona 10mg,lumona 10mg,True,True,False,Wunona Ian,LUMONA LANO,furonaaf,Wunona Ian,Wunona Ian,True
+P3122.jpg,Bislol,bislol,False,False,False,B: slol,BI STOL,Bislol,B: slol,Bislol,True
+P3128.jpg,Thyrox,thyrox,False,False,False,Tynox,THANK,Thyrox,Tynox,Tynox,False
+P3136.jpg,Bislol,bislol,False,False,False,Bislol,GSTOL,Bislol,Bislol,Bislol,True
+P3140.jpg,Biltin,biltin,False,False,False,oillin,CHIHY,Billi,oillin,oillin,False
+P3160.jpg,Maxima,maxima,False,False,True,"3:x-),",MAXIME,Nexe-mups,"3:x-),","3:x-),",True
+P3167.jpg,Ceftriaxone,ceftriaxone,False,False,False,Cuftrarone,CHITEROXONE,Ceftriaxone,Cuftrarone,Cuftrarone,False
+P3174.jpg,Doxicap,doxicap,False,False,True,Doxieap,DIXIER,Doxicap,Doxicap,Doxieap,False
+P3176.jpg,Emep,emep,False,False,True,Emep,EMED,Emep,Emep,Emep,False
+P3181.jpg,Glasin,glasin,True,False,False,Gdavin,GLANEN,Glasin,Gdavin,Gdavin,False
+P3188.jpg,Ceevit,ceevit,False,False,False,ceevit,CLEAVIT,ceevit,ceevit,ceevit,True
+P3189.jpg,Aropen,aropen,False,False,True,Aropen,AMOUNT,Aropen,Aropen,Aropen,False
+P3192.jpg,Napa,napa,False,False,False,Zg8,NOPO,PG,Zg8,Zg8,False
+P3200.jpg,Napa,napa,False,False,False,Na a,NAP &,Napa,Na a,Na a,False
+P3201.jpg,Fexo,fexo,False,False,False,fcxo,FLRO,Fexo,fcxo,fcxo,True
+P3213.jpg,Cefaxine,cefaxine,True,False,False,Cefeoyxie,CASHIXING,Cefuroxime,Cefeoyxie,Cefeoyxie,True
+P3217.jpg,Maxpro,maxpro,False,False,True,Maepono,MANUFEND,Maxpro,Maepono,Maepono,False
+P3235.jpg,Flamex,flamex,False,False,True,PlrmLx,PLANCY,Barmax,PlrmLx,PlrmLx,False
+P3248.jpg,Nidocard RTD,nidocard rtd,False,False,False,Nicbocard RId,NICBCEFUL RHD,Nidocard RTD,Nicbocard RId,Nicbocard RId,False
+P3249.jpg,Meropenem,meropenem,False,False,False,Mroperam,MANOPERANN,Meropenem,Mroperam,Mroperam,True
+P3264.jpg,Anlin,anlin,True,False,True,Anl'n,ANCH,Anlin,Anlin,Anl'n,True
+P3265.jpg,Cotnim,cotnim,False,False,True,C了3,OPINION,Cef-3,C了3,C了3,False
+P3266.jpg,Omep,omep,False,False,True,o3L,OMUP,coral,o3L,o3L,False
+P3270.jpg,Xinc B,xinc b,False,False,True,x,XIME @,Rex,x,x,True
+P3281.jpg,Emistat,emistat,False,False,False,Finistat,ENTATAT,anustat,Finistat,Finistat,False
+P3284.jpg,Ceftriaxone,ceftriaxone,False,False,False,C EFTRIAXONE,CEFTRIXONE,Ceftriaxone,Ceftriaxone,Ceftriaxone,True
+P3299.jpg,Rolac,rolac,False,False,False,ROLAL,ROLAC,Rolac,Rolac,Rolac,False
+P3311.jpg,Pethidine,pethidine,False,False,False,PetRidin..,PETRILINE..,Pethidine,PetRidin..,Pethidine,False
+P3313.jpg,Rolac,rolac,False,False,False,Rolac,ROLAC,Rolac,Rolac,Rolac,False
+P3349.jpg,Rolac,rolac,False,False,False,ROLAC -,ROLAC -,Rolac,ROLAC -,Rolac,False
+P3352.jpg,Ambrox,ambrox,False,False,False,AMBROX,AM BROX,Ambrox,Ambrox,Ambrox,False
+P3358.jpg,Omeprazole,omeprazole,False,False,False,OMEPRnZOLE,OMEPRAZOLE,Omeprazole,Omeprazole,Omeprazole,False
+P3381.jpg,Xinc B,xinc b,False,False,True,Xinc B,XINC B,xinc b,xinc b,xinc b,True
+P3393.jpg,Entecavir,entecavir,True,False,False,Entecavn,EMECAVN,Entecavir,Entecavn,Entecavir,False
+P3397.jpg,Fatisol,fatisol,True,False,False,facty sol,FACTY SD!,Fatisol,facty sol,facty sol,False
+P3398.jpg,Meropenem,meropenem,False,False,False,Menoponon,NOOPOM,menofemin,Menoponon,Menoponon,True
+P3399.jpg,Algin,algin,False,False,True,Algh,ALGN,Algin,Algh,Algin,False
+P3406.jpg,Napa,napa,False,False,False,Napa,NAPA,Napa,Napa,Napa,False
+P3420.jpg,Diabetic,diabetic,False,False,False,biabetie,DISBOL HE,Diabetic,biabetie,biabetie,True
+P3436.jpg,Omeprazole,omeprazole,False,False,False,Gmepnurok,OMSPERSON,Greenox,Gmepnurok,Gmepnurok,False
+P3439.jpg,Tab.,tab.,False,False,True,Ia!.,TAX:,Cap.,Ia!.,Ia!.,False
+P3440.jpg,Tab,tab,False,False,True,b,TAX,CBC,b,b,True
+P3443.jpg,Omep,omep,False,False,True,Cmp,COMP,cap,Cmp,Cmp,False
+P3458.jpg,Tab:,tab:,False,False,True,Teo.,7@6:,tab.,Teo.,Teo.,False
+P3459.jpg,Napa,napa,False,False,False,Naca,NEXA,Nacl,Naca,Naca,False
+P3464.jpg,tab.,tab.,False,False,True,tao.,TAX .,tab.,tao.,tao.,True
+P3480.jpg,Algin,algin,False,False,True,Aigin,AIGIM,Algin,Algin,Algin,False
+P3482.jpg,Napa,napa,False,False,False,11,NAPS,B126,11,11,False
+P3486.jpg,Edeloss,edeloss,True,False,False,Ede lors,ECE LOSS,Edeloss,Ede lors,Edeloss,True
+P3488.jpg,tab.,tab.,False,False,True,Tb:,TAX.,Tab:,Tb:,Tb:,False
+P3491.jpg,Omeprazole,omeprazole,False,False,False,Ompna zole,OMPON A BOLE,Omeprazole,Ompna zole,Ompna zole,False
+P3495.jpg,Anadol,anadol,False,False,False,Ana do!,:ANA DOL,Anadol,Ana do!,Anadol,True
+P3497.jpg,Emistat,emistat,False,False,False,Eininta),ENTATAI,Bilista,Eininta),Eininta),True
+P3500.jpg,Napa,napa,False,False,False,Napar,NOPO,Napa,Napar,Napar,True
+P3501.jpg,Inj.,inj.,False,False,True,Jny.,~INS.,Inf.,Jny.,Jny.,True
+P3508.jpg,Rolac,rolac,False,False,False,Roluc,ROLE,Rolac,Rolac,Rolac,False
+P3520.jpg,Diet,diet,False,False,False,diet,DATET,Diet,Diet,Diet,False
+P3531.jpg,Vasco,vasco,False,False,False,Vasco,VASCO,vasco,vasco,vasco,False
+P3535.jpg,Omeprazole,omeprazole,False,False,False,Omeprtazole,OMEPTAZOLE,Omeprazole,Omeprazole,Omeprazole,False
+P3543.jpg,Actrapid,actrapid,False,False,False,Acthrapid,ACTREAPED,Actrapid,Actrapid,Actrapid,False
+P3545.jpg,Diet,diet,False,False,False,diet,DENT,Diet,Diet,Diet,False
+P3552.jpg,Emistat,emistat,False,False,False,Emielat,EMISTAT,Emistat,Emielat,Emistat,True
+P3554.jpg,Voltalin,voltalin,False,False,False,Vo I talin,VOLALING,Voltalin,Vo I talin,Voltalin,False
+P3556.jpg,Solupred,solupred,False,False,False,bolpred,SOLDPMED,solupred,bolpred,solupred,False
+P3575.jpg,Injection,injection,False,False,False,I;u.,I^J.,Inf.,I;u.,I;u.,False
+P3583.jpg,Flucloxacillin,flucloxacillin,False,False,False,Fluelexaiirn,FLUE LEXAEL/HM,Flucloxin,Fluelexaiirn,Fluelexaiirn,False
+P3590.jpg,Injection,injection,False,False,False,-Svy,GST,X-ray,-Svy,-Svy,True
+P3614.jpg,Syrup,syrup,False,False,False,y p,SYP,Syrup,y p,y p,False
+P3617.jpg,V-plex,v-plex,False,False,False,V- plex,V-PLEX,V-plex,V-plex,V-plex,True
+P3624.jpg,Follison,follison,True,False,True,Fll son,FELUSON,Follison,Fll son,Fll son,False
+P3629.jpg,Napa,napa,False,False,False,Napa,NAPA,Napa,Napa,Napa,False
+P3638.jpg,Algin,algin,False,False,True,Aqin,AYON,Afrin,Aqin,Aqin,False
+P3643.jpg,Tablet,tablet,False,False,False,Tab.,TABLE,tab.,tab.,tab.,False
+P3646.jpg,Ceftriaxone,ceftriaxone,False,False,False,efriaront,RETUTION ON,Ceftriaxone,efriaront,efriaront,False
+P3666.jpg,Fexo,fexo,False,False,False,Fcxo,FKKO,Fexo,Fcxo,Fcxo,False
+P3672.jpg,Diet,diet,False,False,False,el:,DEL :,Beklo,el:,el:,False
+P3684.jpg,CRP,crp,False,False,True,CpP,CRP,cap,CpP,CpP,False
+P3713.jpg,Hydronix,hydronix,True,False,False,Hydronis,MYDRONIX,Hydronix,Hydronix,Hydronix,False
+P3715.jpg,Syrup,syrup,False,False,False,. S+p.,. BYP.,Cap.,. S+p.,. S+p.,False
+P3722.jpg,CBC,cbc,False,False,False,CBC,CBC,CBC,CBC,CBC,False
+P3726.jpg,Diet,diet,False,False,False,-Die-l,- DUE-1,Dia-K,-Die-l,-Die-l,False
+P3727.jpg,Imipenem,imipenem,True,False,False,Imipenem,IMIPENEW,Imipenem,Imipenem,Imipenem,False
+P3734.jpg,Drop,drop,False,False,False,dro p,DROP,Drop,dro p,dro p,True
+P3735.jpg,Nasal,nasal,False,False,False,Nasal,NASAL,Nasal,Nasal,Nasal,True
+P3743.jpg,Norsol,norsol,False,False,False,Nowo!.,NON01.,novonil,Nowo!.,Nowo!.,True
+P3744.jpg,Napa,napa,False,False,False,zapa,NOPA,Napa,zapa,zapa,False
+P3746.jpg,Iracet,iracet,False,False,False,Jratet,JRACE +,Iracet,Jratet,Jratet,True
+P3749.jpg,Normal,normal,False,False,False,Normol,NORMAL,Normal,Normol,Normal,True
+P3751.jpg,Ursocol,ursocol,False,False,False,U;soco),US S O CO1,Ursocol,U;soco),U;soco),True
+P3753.jpg,Folison,folison,False,False,True,l,FOLISE ON,Flv,l,l,False
+P3754.jpg,Capsule,capsule,False,False,False,Cap·,CAP :,cap,Cap·,Cap·,True
+P3766.jpg,Injection,injection,False,False,False,Hru,INV,Syrup,Hru,Hru,False
+P3770.jpg,Nasal,nasal,False,False,False,msa,MANAL,Emistat,msa,msa,False
+P3772.jpg,Drop,drop,False,False,False,drop,DNORP,Drop,Drop,Drop,False
+P3773.jpg,Iracet,iracet,False,False,False,6CC,SROUT,Ace,6CC,6CC,False
+P3779.jpg,Imipenem,imipenem,True,False,False,Iinipen rn,JOHPEREN,Imipenem,Iinipen rn,Iinipen rn,False
+P3783.jpg,Emistat,emistat,False,False,False,Emintat,EMINTAT,Emistat,Emistat,Emistat,False
+P3784.jpg,Syrup,syrup,False,False,False,Sy p:,SYP:,syp,Sy p:,Sy p:,True
+P3787.jpg,Norsol,norsol,False,False,False,Wors:l,NOR01,Norsol,Wors:l,Wors:l,False
+P3790.jpg,Tazid,tazid,True,False,False,Tatid,TOTAL,Tazid,Tazid,Tatid,False
+P3793.jpg,Kacin,kacin,False,False,False,,KALAN,,,,False
+P3801.jpg,ERP,erp,True,False,True,ELP,CAPP,ERP,ELP,ELP,True
+P3806.jpg,Injection,injection,False,False,False,Anj .,QTY :,Inj.,Anj .,Anj .,False
+P3827.jpg,Traxyl,traxyl,False,False,True,Trroxyl,TAXKYSL,Traxyl,Trroxyl,Trroxyl,False
+P3829.jpg,Caprodycin,caprodycin,True,False,False,Caprdyein,CARROYGIN,Caprodycin,Caprodycin,Caprodycin,False
+P3832.jpg,Syrup,syrup,False,False,False,.Sap·,.SUP:,cap,.Sap·,.Sap·,True
+P3833.jpg,Cotrim,cotrim,False,False,True,Cotrim,COTRIM,Cotrim,Cotrim,Cotrim,False
+P3848.jpg,Monas,monas,False,False,False,Mona,MONAC,Monas,Mona,Monas,False
+P3857.jpg,Napa,napa,False,False,False,Napa,NOPO,Napa,Napa,Napa,False
+P3875.jpg,Tablet,tablet,False,False,False,Tab .,TABLE :,tab.,Tab .,Tab .,True
+P3876.jpg,Napa,napa,False,False,False,Wpk,NAP<,PG,Wpk,Wpk,False
+P3877.jpg,Tablet,tablet,False,False,False,Tab .,TABLE :,tab.,Tab .,Tab .,False
+P3884.jpg,Rolac,rolac,False,False,False,Rolae,ROLE,Rolac,Rolac,Rolac,False
+P3889.jpg,Rolac,rolac,False,False,False,Nb,SALE,Nabu,Nb,Nb,False
+P3893.jpg,Sergel,sergel,False,False,False,sergel,SERVICE/,Sergel,Sergel,Sergel,False
+P3906.jpg,Tablet,tablet,False,False,False,Tab,T05,tab,tab,tab,False
+P3916.jpg,Tablet,tablet,False,False,False,Eb.,TAX.,tab.,Eb.,Eb.,True
+P3917.jpg,Ketorolac,ketorolac,False,False,False,Le honolae,KE FOOD LOR,Ketorolac,Le honolae,Le honolae,True
+P3928.jpg,Omeprazole,omeprazole,False,False,False,Ompntsle,DYPPNORBL,Montelm,Ompntsle,Ompntsle,True
+P3946.jpg,Omep,omep,False,False,True,Onep,DEEP,Omep,Onep,Onep,False
+P3955.jpg,Tablet,tablet,False,False,False,Tb:,TAB.,Tab:,Tb:,Tb:,False
+P3982.jpg,Injection,injection,False,False,False,·,:JV.,Es,·,·,True
+P3984.jpg,Tablet,tablet,False,False,False,.Tab.,** TAB.,tab.,.Tab.,.Tab.,False
+P3987.jpg,Fenadin,fenadin,False,False,False,Fena din,FEWALIN,Fenadin,Fenadin,Fenadin,True
+P3990.jpg,Monas,monas,False,False,False,？,MOMEN,Es,？,？,False
+P3994.jpg,Syrup,syrup,False,False,False,Sy P,SYP,syp,Sy P,Sy P,False
+P4018.jpg,Tablet,tablet,False,False,False,Tab.,TABLE,tab.,tab.,tab.,False
+P4026.jpg,Levofloxacin,levofloxacin,False,False,False,Laxolonth,LOYOLLOKARD,axon,Laxolonth,Laxolonth,True
+P4038.jpg,Tablet,tablet,False,False,False,—Ta·,TAX :,tab,—Ta·,—Ta·,False
+P4040.jpg,Tablet,tablet,False,False,False,|clo,TAX,Seclo,|clo,|clo,False
+P4043.jpg,Ace,ace,False,False,False,Ace,ACE,Ace,Ace,Ace,True
+P4044.jpg,Tablet,tablet,False,False,False,Jab,TAX,tab,Jab,Jab,True
+P4047.jpg,DDR,ddr,False,False,False,DD,DPR,DDR,DD,DD,True
+P4048.jpg,Tablet,tablet,False,False,False,Tah,TAX,tab,Tah,Tah,False
+P4049.jpg,Brain.V,brain.v,False,False,False,Bnain.V,BREAD : V,Brain.V,Brain.V,Brain.V,True
+P4067.jpg,Ecosprin,ecosprin,False,False,False,Eeoopirin,RECPIERN,Ecosprin,Eeoopirin,Eeoopirin,True
+P4069.jpg,Hepanor,hepanor,False,False,False,pmH,DEPART,p/c,pmH,pmH,False
+P4082.jpg,Montelukast,montelukast,False,False,False,Mortkeltut,NOBLCLET&KT,Montelm,Mortkeltut,Mortkeltut,True
+P4086.jpg,Alrin,alrin,True,False,True,i~,AMOUNT,inj,i~,i~,False
+P4090.jpg,Paracetamol,paracetamol,False,False,False,Raracrlemol,PREACRLCOMOL,Paracetamol,Raracrlemol,Raracrlemol,False
+P4092.jpg,Omeprazole,omeprazole,False,False,False,Omlprapol,ONEPRESSOLS,Omeprazole,Omlprapol,Omlprapol,True
+P4095.jpg,Tablet,tablet,False,False,False,Tab.,TAB:,tab.,tab.,tab.,False
+P4102.jpg,Bizoran,bizoran,False,False,False,Qoa,BI20FAN,FONA,Qoa,Qoa,False
+P4103.jpg,Diet,diet,False,False,False,-Diel:,-DEL:,Diet,-Diel:,-Diel:,True
+P4104.jpg,Normal,normal,False,False,False,Normal,NORMAL,Normal,Normal,Normal,False
+P4130.jpg,Napa,napa,False,False,False,Z,NORM,Zox,Z,Z,True
+P4142.jpg,Capsule,capsule,False,False,False,`,STY:,Es,`,`,False
+P4161.jpg,Capsule,capsule,False,False,False,CJS,C,cosec,CJS,CJS,True
+P4163.jpg,Sucsef,sucsef,True,False,False,Sx,SUMMARY,esmax,Sx,Sx,False
+P4168.jpg,Metro,metro,False,False,False,Metrco,METHO,Metro,Metro,Metro,False
+P4171.jpg,Ketorolac,ketorolac,False,False,False,Keto rdao,VETD HOLD,etorac,Keto rdao,Keto rdao,False
+P4180.jpg,Acemox,acemox,True,False,False,Are my,ACE SMM,Ace XR,Are my,Are my,False
+P4184.jpg,Hartman,hartman,True,False,False,Hhartinan,HRUMAN,Hartman,Hhartinan,Hartman,False
+P4185.jpg,Triject,triject,False,False,False,Tryeat,TROVE-F,Triject,Tryeat,Tryeat,True
+P4186.jpg,Rolac,rolac,False,False,False,Rolae,REFICE,Rolac,Rolac,Rolae,False
+P4187.jpg,Injection,injection,False,False,False,T,1,GTN,T,T,False
+P4191.jpg,Emep,emep,False,False,True,Emp,EMPP,Emep,Emp,Emp,False
+P4199.jpg,Alcet,alcet,False,False,True,Alcet,ALCEH,Alcet,Alcet,Alcet,False
+P4204.jpg,Xinc B,xinc b,False,False,True,Xinc -β,XINC - 3,xinc b,Xinc -β,Xinc -β,False
+P4207.jpg,Fexofenadine,fexofenadine,False,False,False,Faxsfernodie,FEXO/CROLINE,Fexofenadine,Faxsfernodie,Faxsfernodie,False
+P4217.jpg,Diet,diet,False,False,False,DreX.,DIER.,Drexy,Drexy,DreX.,True
+P4219.jpg,Capsule,capsule,False,False,False,Cap.,CAP.,Cap.,Cap.,Cap.,False
+P4226.jpg,Napa,napa,False,False,False,p,NOPA,PG,p,p,False
+P4229.jpg,Tablet,tablet,False,False,False,Tol.,TAX.,tab.,Tol.,Tol.,False
+P4234.jpg,Normal,normal,False,False,False,Zonm,NOMM,Nonum,Zonm,Zonm,False
+P4238.jpg,Napa,napa,False,False,False,p,NOPA,PG,p,p,False
+P4240.jpg,Omeprazole,omeprazole,False,False,False,Omeprazde,DMEPHANGE,Omeprazole,Omeprazole,Omeprazole,False
+P4251.jpg,Rolac,rolac,False,False,False,Rta,REFACE,RTV,Rta,Rta,False
+P4267.jpg,Omeprazole,omeprazole,False,False,False,OmeRratole,OMEPROZOE,Omeprazole,Omeprazole,Omeprazole,True
+P4279.jpg,Tablet,tablet,False,False,False,-.eb.,TOTAL,tab.,-.eb.,-.eb.,True
+P4280.jpg,Fixcel,fixcel,True,False,True,Fixe,FIXED,Fixcef,Fixe,Fixe,False
+P4283.jpg,Tablet,tablet,False,False,False,Eb,TAX,Es,Eb,Eb,False
+P4298.jpg,Tablet,tablet,False,False,False,ICr.,TAX.,CRP,ICr.,ICr.,True
+P4299.jpg,Napa,napa,False,False,False,mo pC,NAPE,Docopc,mo pC,mo pC,True
+P4303.jpg,Ceevit,ceevit,False,False,False,ces,CASHTY,Es,ces,ces,False
+P4305.jpg,Normal,normal,False,False,False,NormM,NOTMAL,Norium,NormM,Normal,True
+P4332.jpg,Ketorolac,ketorolac,False,False,False,ketorolae,KOTOROLGE,Ketorolac,Ketorolac,Ketorolac,True
+P4334.jpg,Ometid,ometid,True,False,True,Omhid,OMIHD,Ometid,Omhid,Omhid,False
+P4337.jpg,Cefuroxime,cefuroxime,False,False,False,furoim,COFUSTOXIM,Cefuroxime,furoim,furoim,False
+P4339.jpg,Diet,diet,False,False,False,Diet:,DIST:,Diet,Diet:,Diet:,False
+P4341.jpg,Meropenem,meropenem,False,False,False,Meropemum,MEXOPOMUM,Meropenem,Meropemum,Meropenem,False
+P4343.jpg,Flamex,flamex,False,False,True,Flamux,FLANEX.,Flamex,Flamex,Flamex,False
+P4352.jpg,Supp.,supp.,False,False,True,Suupe.,GAPER:,Supp.,Suupe.,Suupe.,False
+P4354.jpg,Ansulin,ansulin,False,False,False,Ampulin .,AMOUNTIN :,Ansulin R,Ampulin .,Ampulin .,False
+P4365.jpg,Normal,normal,False,False,False,Nl,NOMEL,Nacl,Nl,Nl,True
+P4367.jpg,Omep,omep,False,False,True,amKp,OMP,Emep,amKp,amKp,False
+P4372.jpg,Injection,injection,False,False,False,rns.,SS,Inf.,rns.,rns.,True
+P4375.jpg,Capsule,capsule,False,False,False,Cp.,CAP.,Cap.,Cp.,Cp.,False
+P4376.jpg,Flamex,flamex,False,False,True,Flamyx,FLAWAY,Flamex,Flamyx,Flamyx,False
+P4381.jpg,Tablet,tablet,False,False,False,Tab.,TAX.,tab.,tab.,tab.,False
+P4382.jpg,Revert,revert,True,False,True,Revenb,REVERT,Revere,Revenb,Revert,False
+P4391.jpg,Flux,flux,False,False,False,·月UX,RUX,Flux,·月UX,·月UX,False
+P4401.jpg,SUP-,sup-,True,False,True,sup-,SUP-,SUP-,SUP-,SUP-,False
+P4404.jpg,Injection,injection,False,False,False,'..,TAX.,Cap.,'..,'..,False
+P4405.jpg,Ceftriaxone,ceftriaxone,False,False,False,ufhaia ron,OFTAIZON,acron,ufhaia ron,ufhaia ron,False
+P4409.jpg,Injection,injection,False,False,False,"Hry,","TAX,",Feryx,"Hry,","Hry,",True
+P4414.jpg,Omeprazole,omeprazole,False,False,False,Omapnsle,: OPPORTABLE,Capsule,Omapnsle,Omapnsle,False
+P4416.jpg,Napa,napa,False,False,False,Nop,NOPR,Top,Nop,Nop,False
+P4417.jpg,Xinc B,xinc b,False,False,True,xInc -3,XINC - B,xinc b,xInc -3,xInc -3,False
+P4428.jpg,Omeprazole,omeprazole,False,False,False,omplnm,COMP(DOM),milam,omplnm,omplnm,False
+P4432.jpg,Bizoran,bizoran,False,False,False,Bigx>>,DISORM,Bilan,Bigx>>,Bigx>>,False
+P4433.jpg,Diet,diet,False,False,False,-Die t.,DICT.,Diet,-Die t.,-Die t.,False
+P4436.jpg,Ceftriaxone,ceftriaxone,False,False,False,erfharom,EEFINIER,Rivarox,erfharom,erfharom,True
+P4442.jpg,Omeprazole,omeprazole,False,False,False,omplnm,DUMP (POM),milam,omplnm,omplnm,False
+P4456.jpg,Omeprazole,omeprazole,False,False,False,omeinx Zue,OMELNABLE,Novelin lite,omeinx Zue,omeinx Zue,False
+P4460.jpg,Diabetic,diabetic,False,False,False,Diabeti'e,DIABCHE,Diabetic,Diabeti'e,Diabetic,False
+P4461.jpg,Ceftriaxone,ceftriaxone,False,False,False,@frcauou,CHANGE,Profrauof,@frcauou,@frcauou,False
+P4462.jpg,Metro,metro,False,False,False,Melto,MELRO,Keto,Melto,Metro,False
+P4477.jpg,Ceftriaxone,ceftriaxone,False,False,False,cefriner,COFFIN,Cefaxine,cefriner,cefriner,False
+P4491.jpg,diabetic,diabetic,False,False,False,Diabelic,DIABELIC,Diabetic,Diabetic,Diabetic,False
+P4496.jpg,actrapid,actrapid,False,False,False,Aetrapid,ACTRAPPLA,Actrapid,Actrapid,Actrapid,False
+P4520.jpg,flamex,flamex,False,False,True,F lamex,FLANEX,Flamex,Flamex,Flamex,False
+P4524.jpg,diet,diet,False,False,False,Die,DIES,Diet,Die,Die,False
+P4525.jpg,normal,normal,False,False,False,,XNMM QT,,,,False
+P4537.jpg,o2 inhalation,o2 inhalation,False,True,False,Ol inhalation,OL IMLALHAM,o2 inhalation,Ol inhalation,Ol inhalation,False
+P4545.jpg,actrapid,actrapid,False,False,False,Aetnapi'd,ACTNOPIND,Actrapid,Aetnapi'd,Actrapid,False
+P4553.jpg,tab,tab,False,False,True,Tab,TABLE,tab,tab,tab,True
+P4562.jpg,avolac,avolac,False,False,False,Avolu,AVOLU,Avolac,Avolu,Avolac,True
+P4570.jpg,cefazid,cefazid,True,False,False,Cefazid,CERAZIZ,cefazid,cefazid,cefazid,True
+P4583.jpg,histacin,histacin,False,False,False,Hhista.ein,HSTALE,histacin,Hhista.ein,Hhista.ein,False
+P4596.jpg,abasaglar,abasaglar,False,False,False,Abasag lay,ALLASSING DAY,Abasaglar,Abasaglar,Abasag lay,True
+P4600.jpg,diet,diet,False,False,False,Dlet,DEL,Diet,Dlet,Dlet,False
+P4608.jpg,nalbun,nalbun,False,False,False,Nalbun·2,NOLBUM-2,nalbun 2,Nalbun·2,Nalbun·2,True
+P4612.jpg,napa,napa,False,False,False,Napa,NAPA,Napa,Napa,Napa,False
+P4615.jpg,tab,tab,False,False,True,Tah.,TAX.,tab.,Tah.,Tah.,False
+P4617.jpg,tab,tab,False,False,True,Tab.,TABLE:,tab.,tab.,tab.,False
+P4622.jpg,diet,diet,False,False,False,Die f,BIE +,Diet,Die f,Die f,False
+P4632.jpg,inj,inj,False,False,True,2nj·,JAY,inj,2nj·,2nj·,True
+P4647.jpg,high,high,False,False,False,ligy.,CITY,Flagyl,ligy.,ligy.,False
+P4648.jpg,protein,protein,False,False,False,"pn,in'n",RM/LIN,Anlin,"pn,in'n","pn,in'n",False
+P4652.jpg,vancomycin,vancomycin,False,False,False,Vanomyin,YONDYNY ON,Vancomycin,Vancomycin,Vanomyin,False
+P4661.jpg,cabergol,cabergol,True,False,False,caeerqol,CASHAGE(G),cabergol,caeerqol,caeerqol,False
+P4665.jpg,budicort,budicort,False,False,False,Budicost,BUDICOT,budicort,budicort,budicort,False
+P4667.jpg,supp,supp,False,False,True,Supp.,SUPP.,Supp.,Supp.,Supp.,False
+P4669.jpg,voltalin,voltalin,False,False,False,VoltuUn,VOLTABLE,Voltalin,VoltuUn,VoltuUn,False
+P4678.jpg,p/c,p/c,False,False,False,p/ C,P/C,p/c,p/ C,p/ C,True
+P4680.jpg,xinc b,xinc b,False,False,True,xinc B,XINC B,xinc b,xinc b,xinc b,False
+P4682.jpg,coral cal d,coral cal d,True,False,False,cal D,COTALCL D,coral rd,cal D,cal D,True
+P4703.jpg,diet,diet,False,False,False,Diet,DIET,Diet,Diet,Diet,False
+P4704.jpg,5% dns,5% dns,False,True,False,DNS,5% DNS,5% dns,DNS,5% dns,False
+P4707.jpg,nalbun 2,nalbun 2,False,True,True,NaIbun-,NALBUN-2,nalbun-1,NaIbun-,NaIbun-,True
+P4713.jpg,ceevit,ceevit,False,False,False,Ceevit,CELUTH,ceevit,ceevit,ceevit,False
+P4720.jpg,ceftazidime,ceftazidime,False,False,False,Cof tazid me,CPT TAXIDINE,ceftazidime,Cof tazid me,ceftazidime,False
+P4721.jpg,nalbun 2,nalbun 2,False,True,True,Nal bun- 2,NALBUN-2,Nalbun - 2,Nal bun- 2,Nal bun- 2,False
+P4727.jpg,ceevit,ceevit,False,False,False,CewII,CENTLE,Cefim,CewII,CewII,True
+P4731.jpg,trum-3,trum-3,True,True,False,Trum-,TRUN - 3,trum-3,Trum-,trum-3,False
+P4737.jpg,xinc b,xinc b,False,False,True,Xinc -,XINC -G,xinc b,xinc b,xinc b,False
+P4744.jpg,megaba,megaba,True,False,False,Megaba,MEGADOA,megaba,megaba,megaba,True
+P4749.jpg,ceevit,ceevit,False,False,False,ceevit,CELNN +,ceevit,ceevit,ceevit,False
+P4754.jpg,budicort,budicort,False,False,False,Budieont,BUDMONT,budicort,Budieont,budicort,False
+P4756.jpg,trum-3,trum-3,True,True,False,Trum-3,TRUN-3,trum-3,trum-3,trum-3,False
+P4772.jpg,windel plus,windel plus,False,False,False,windel plus.,WINDEL PLUS,windel plus,windel plus,windel plus,False
+P4787.jpg,xinc,xinc,False,False,False,xinei,XKNC :,xinc,xinei,xinei,False
+P4807.jpg,nalbun 2,nalbun 2,False,True,True,Nalbom-L,NALBAN -L,Calbo-D,Nalbom-L,Nalbom-L,False
+P4821.jpg,protein,protein,False,False,False,prudain,PROTAIN,Pirulin,prudain,protein,False
+P4822.jpg,libott,libott,True,False,False,Libolt,LIBOUT,libott,libott,libott,False
+P4824.jpg,omeprazole,omeprazole,False,False,False,Omeprazole.,DMEPRAZOLE,Omeprazole,Omeprazole,Omeprazole,True
+P4825.jpg,emistat,emistat,False,False,False,Emistuk,ERMICTUL,Emistat,Emistuk,Emistuk,False
+P4826.jpg,nalbun-1,nalbun-1,False,True,True,Nalbun -l,NALBUN - 1,Nalbun - 2,Nalbun -l,Nalbun -l,False
+P4836.jpg,liberts,liberts,False,False,False,LibbM,LILB43,libott,LibbM,LibbM,False
+P4844.jpg,xinc b,xinc b,False,False,True,xiR-,Mike - K,xinc,xiR-,xiR-,False
+P4857.jpg,napa,napa,False,False,False,Nspa,N-PA,Napa,Nspa,Nspa,True
+P4866.jpg,omeprazole,omeprazole,False,False,False,Coarpraiel,CAPPROSSUL,Comprid,Coarpraiel,Coarpraiel,False
+P4870.jpg,xinc,xinc,False,False,False,xoc _,KPR C _,xinc b,xoc _,xoc _,False
+P4873.jpg,meropenem,meropenem,False,False,False,Merropenern,MEROPENEN,Meropenem,Merropenern,Meropenem,False
+P4884.jpg,emistat,emistat,False,False,False,Enistar,EWAISTAT,Emistat,Enistar,Emistat,False
+P4894.jpg,high,high,False,False,False,11i s h,HIGH,high,11i s h,11i s h,False
+P4914.jpg,5% dns,5% dns,False,True,False,DNS,S% DNS,5% dns,DNS,DNS,False
+P4930.jpg,ointment,ointment,False,False,False,oin tment,OINTMENT,ointment,ointment,ointment,False
+P4932.jpg,supp,supp,False,False,True,SuPp,SMPP,supp,supp,supp,False
+P4936.jpg,filmet,filmet,False,False,False,Filner,FILTER,Filofer,Filner,Filner,False
+P4944.jpg,xinc b,xinc b,False,False,True,xine -B,XINE-3,xinc b,xine -B,Xinc-B,False
+P4951.jpg,histacin,histacin,False,False,False,H'stau',+HTAUW,Hastaol,H'stau',H'stau',False
+P4970.jpg,emistat,emistat,False,False,False,Em'stut,EMLSTAT,Emistat,Em'stut,Emistat,True
+P4989.jpg,omeprazole,omeprazole,False,False,False,Suepheanol,DUE PROFILE,Hepanor,Suepheanol,Suepheanol,False
+P5001.jpg,histacin,histacin,False,False,False,Hi'staLin,HISTAUN,histacin,Hi'staLin,histacin,False
+P5009.jpg,p/c,p/c,False,False,False,p /c,~/C,p/c,p /c,p /c,False
+P5016.jpg,apeclo sr,apeclo sr,True,False,False,Ihpecha W..,APACTS: SR,apeclo sr,Ihpecha W..,Ihpecha W..,False
+P5020.jpg,metaconil,metaconil,True,False,False,Metqcw),METROMI,methicap,Metqcw),Metqcw),False
+P5028.jpg,mucolyt,mucolyt,False,False,False,mwCoyl,MYCINT,Mecol,mwCoyl,mwCoyl,False
+P5031.jpg,anadol,anadol,False,False,False,Anata1,AMOUNT,anustat,Anata1,Anata1,False
+P5035.jpg,nexe,nexe,False,False,False,Mexl_,MEXE,Dexlor,Mexl_,Mexl_,False
+P5036.jpg,don-a,don-a,False,False,True,Dm-A,DON-R,Don-A,Dm-A,Don-A,True
+P5053.jpg,alafix,alafix,False,False,False,Ao-Sx,ADJEX,Calcor-Dx,Ao-Sx,Ao-Sx,False
+P5054.jpg,monfast,monfast,False,False,False,Monfost,MONDEST,monfast,monfast,monfast,True
+P5059.jpg,normanal,normanal,True,False,False,Normanal,NORMANAL,normanal,normanal,normanal,False
+P5073.jpg,rivotril,rivotril,False,False,False,RivoheiL,RIVOHEL,Rivotril,RivoheiL,Rivotril,False
+P5074.jpg,denvar,denvar,False,False,False,Denv,DENVOY,denvar,Denv,denvar,False
+P5075.jpg,flux,flux,False,False,False,Flux,FLUX,Flux,Flux,Flux,True
+P5077.jpg,napa one,napa one,False,False,False,Mapa one,NAPA ONE,Napa one,Napa one,Napa one,False
+P5099.jpg,dexnaaf,dexnaaf,True,False,True,Dexnaa,DENCAL,dexnaaf,dexnaaf,dexnaaf,False
+P5100.jpg,cbc,cbc,False,False,False,CGL,COC,Calbo,CGL,CGL,True
+P5102.jpg,rolac,rolac,False,False,False,Rolae,ROLAC,Rolac,Rolac,Rolac,False
+P5104.jpg,nexe,nexe,False,False,False,Nexc,NEXC,nexe,Nexc,Nexc,False
+P5119.jpg,emixef,emixef,True,False,False,Emvxe /,EXPIRES |,emixef,Emvxe /,Emvxe /,False
+P5122.jpg,torax,torax,False,False,True,Torir X,THANK,vorirox,Torir X,Torir X,True
+P5135.jpg,loba-g,loba-g,False,False,False,LOBA-GL,LOBA-G,loba-g,loba-g,loba-g,False
+P5136.jpg,nexe mups,nexe mups,False,False,True,NexL MUps,NOXL MUPS,nexe mups,NexL MUps,nexe mups,False
+P5138.jpg,nexe,nexe,False,False,False,Zn×n,NEXC,Anlin,Zn×n,Zn×n,False
+P5143.jpg,paveset,paveset,True,False,False,Povsef,BVESA(,paveset,Povsef,Povsef,False
+P5145.jpg,nexe mups,nexe mups,False,False,True,UIvI MUr'S,NEXT AVPS,Exium Mups,UIvI MUr'S,UIvI MUr'S,False
+P5190.jpg,ornopain,ornopain,False,False,False,onnopain,ONNOPANN,ornopain,ornopain,ornopain,False
+P5200.jpg,torax,torax,False,False,True,Torux,TAXAX,torax,Torux,torax,False
+P5206.jpg,cabretol,cabretol,True,False,False,Cabetol,COUPONOL.,cabretol,cabretol,Cabetol,True
+P5223.jpg,fanopen,fanopen,True,False,True,Fanopen,FAMOPEN,fanopen,fanopen,fanopen,False
+P5231.jpg,liquid,liquid,False,False,False,liqiel,LIQFEL,Libidex,liqiel,liqiel,False
+P5239.jpg,novonil,novonil,True,False,False,Novotni/,NOVTHI/,novonil,Novotni/,Novotni/,False
+P5240.jpg,voltalin,voltalin,False,False,False,Vollceln,VO/HELTY,Follison,Vollceln,Vollceln,True
+P5246.jpg,blomen,blomen,True,False,False,atomen,PROMEN,Aropen,atomen,atomen,False
+P5253.jpg,myolax,myolax,False,False,False,Myolayo,MYOLANG,Myolax,Myolayo,Myolax,False
+P5255.jpg,nexe,nexe,False,False,False,Nexe,NEXC,nexe,nexe,nexe,True
+P5263.jpg,ratinol,ratinol,False,False,True,Ratnof,RAFNSP,ratinol,Ratnof,Ratnof,True
+P5265.jpg,clonapex,clonapex,False,False,False,Clonapey,CLAPEX,clonapex,clonapex,clonapex,True
+P5271.jpg,nexe mups,nexe mups,False,False,True,Nexe mey,HERE MVP,nexe mups,Nexe mey,Nexe mey,True
+P5278.jpg,metro,metro,False,False,False,metno,METNO,Metro,Metro,Metro,True
+P5292.jpg,montelon,montelon,True,False,True,Montelon,MONTHION,montelon,montelon,montelon,True
+P5299.jpg,torax,torax,False,False,True,TorlX,TOXLK,torax,TorlX,TorlX,True
+P5307.jpg,nexe mups,nexe mups,False,False,True,Nexe Mup,NEXT MURPS,nexe mups,Nexe Mup,nexe mups,False
+P5317.jpg,moxigram,moxigram,False,False,False,Moxigram,MOXIJRAM,Moxigram,Moxigram,Moxigram,True
+P5319.jpg,fexo,fexo,False,False,False,fer0,FOR O,Feryx,fer0,fer0,True
+P5331.jpg,alafix,alafix,False,False,False,Alq fx,ALA SX,alafix,Alq fx,Alq fx,False
+P5348.jpg,nexe,nexe,False,False,False,ZCCxlP,MAKE,cap,ZCCxlP,ZCCxlP,True
+P5355.jpg,alafix,alafix,False,False,False,Aiasio,PINSTY,alafix,Aiasio,Aiasio,False
+P5356.jpg,texit,texit,False,False,True,Tep小,TEXT +,temo,Tep小,Tep小,False
+P5357.jpg,texit,texit,False,False,True,Teoid,TRINTS,Tazid,Teoid,Teoid,True
+P5358.jpg,ostocal,ostocal,False,False,False,Ostoceal,OSFOC &,ostocal,ostocal,ostocal,True
+P5360.jpg,vonocab,vonocab,False,False,True,Vono(ub,VOMOLAB,vonocab,Vono(ub,vonocab,False
+P5366.jpg,ceevit,ceevit,False,False,False,Ceevi'!,RECEIPT,ceevit,Ceevi'!,Ceevi'!,False
+P5380.jpg,clonapex,clonapex,False,False,False,Clonopex,CHANGE:,clonapex,clonapex,Clonopex,False
+P5382.jpg,voltalin,voltalin,False,False,False,Voltalin,VOHALIN,Voltalin,Voltalin,Voltalin,False
+P5383.jpg,calboral,calboral,False,False,False,Celbonal,PALLORAL,Calboral,Celbonal,Calboral,False
+P5395.jpg,voltalin,voltalin,False,False,False,V6 /talin,V6/FALIN,Voltalin,V6 /talin,V6 /talin,False
+P5400.jpg,nexe,nexe,False,False,False,Nexe,NONE,nexe,nexe,nexe,False
+P5403.jpg,nexe mups,nexe mups,False,False,True,Noxum Mups,NOXIM MVPS,Nexum Mups,Noxum Mups,Nexum Mups,True
+P5421.jpg,afix,afix,False,False,True,Afix,AFX,afix,afix,afix,False
+P5428.jpg,calboral,calboral,False,False,False,Calbsral,CALBOXAL,Calboral,Calboral,Calboral,True
+P5429.jpg,clonapex,clonapex,False,False,False,Clonapex,CLMAPEX,clonapex,clonapex,clonapex,False
+P5436.jpg,ceevit,ceevit,False,False,False,Ceerit,CELART,ceevit,ceevit,ceevit,True
+P5439.jpg,clonapex,clonapex,False,False,False,Clenopex,CLANSPEX,clonapex,Clenopex,clonapex,True
+P5440.jpg,voltalin,voltalin,False,False,False,Voltclin,VELIELIN,Voltalin,Voltalin,Voltalin,True
+P5445.jpg,ratinol,ratinol,False,False,True,Rctinot,REFINOLE,ratinol,Rctinot,Rctinot,False
+P5449.jpg,supp,supp,False,False,True,Supp.,SUPPL,Supp.,Supp.,Supp.,False
+P5451.jpg,phylopen,phylopen,False,False,False,pllylopon,PLAYLOPER,phylopen,pllylopon,phylopen,False
+P5453.jpg,torax,torax,False,False,True,ToraX,TOXAX,torax,torax,torax,True
+P5458.jpg,clonapex,clonapex,False,False,False,Clomapex,CLAMMOPER,clonapex,clonapex,clonapex,True
+P5461.jpg,tarlica,tarlica,True,False,False,Pan lica,TARLICA,tarlica,Pan lica,tarlica,False
+P5468.jpg,voltalin,voltalin,False,False,False,Vo ltaliu,VOLALIN,Voltalin,Vo ltaliu,Voltalin,False
+P5471.jpg,neuro-b,neuro-b,False,False,True,Ncww-β,NCWW-B,Nucef-cv,Ncww-β,Ncww-β,False
+P5477.jpg,fixalrt,fixalrt,True,False,False,Fexolnt,PCKOLNT,Fexolet M,Fexolnt,Fexolnt,False
+P5478.jpg,loba-g,loba-g,False,False,False,LOBA-G-,LOBA-G,loba-g,loba-g,loba-g,True
+P5480.jpg,nintoin sr,nintoin sr,False,False,False,Zisfois,NICTION SR :,Aristovit,Zisfois,Zisfois,False
+P5486.jpg,nexe,nexe,False,False,False,Mexe,KUXE,nexe,Mexe,Mexe,False
+P5488.jpg,microgest,microgest,False,False,False,Mi'Cmgeot,ME'COMEMENT,Microgest,Mi'Cmgeot,Mi'Cmgeot,False
+P5489.jpg,algin,algin,False,False,True,Ahin,ALAN,Afrin,Ahin,Ahin,False
+P5492.jpg,microgest,microgest,False,False,False,Mi'Cmgeo,ME'CHOGET,migo,Mi'Cmgeo,Mi'Cmgeo,False
+P5503.jpg,nexe,nexe,False,False,False,Nuxe,NEXE,nexe,Nuxe,Nuxe,False
+P5504.jpg,nexe,nexe,False,False,False,NLxe,NEXE,nexe,NLxe,NLxe,False
+P5515.jpg,voltalin,voltalin,False,False,False,Vo/talin,VOHALIN,Voltalin,Voltalin,Voltalin,True
+P5522.jpg,torax,torax,False,False,True,Tosax,TOBAC,torax,torax,torax,True
+P5528.jpg,diet,diet,False,False,False,Diet,DICE/,Diet,Diet,Diet,False
+P5530.jpg,emep,emep,False,False,True,Emp,EMPPP,Emep,Emp,Emp,False
+P5534.jpg,ratinol,ratinol,False,False,True,Ratino,RAHINO P,ratinol,ratinol,ratinol,True
+P5545.jpg,artica,artica,True,False,False,ARTECA,ARTICA,artica,artica,artica,False
+P5551.jpg,texit,texit,False,False,True,Tex,JEXT+,Rex,Tex,Tex,False
+P5565.jpg,texit,texit,False,False,True,Tenit,TEXT+,texit,texit,texit,False

@@ -1,0 +1,201 @@
+Images,Text,norm,is_unseen,has_digit,has_lasa_d1,pred,confidence
+P1120.jpg,Delfian,delfian,True,False,False,Deftas,0.7055010696252187
+P1124.jpg,Domin,domin,False,False,False,Boid,0.3144250698387623
+P1166.jpg,Viglimet,viglimet,False,False,False,gtint,0.3186422049999237
+P1195.jpg,Dexter,dexter,False,False,False,Deab,0.40381651371717453
+P1216.jpg,Telfro max,telfro max,False,False,True,Tel,0.6665969292322794
+P1257.jpg,Escilex 5,escilex 5,False,True,False,Esler S,0.6395851841994694
+P1270.jpg,Napro A Plus,napro a plus,False,False,False,Nalhn A Ph.,0.7280170511115681
+P1281.jpg,Zymet Pro,zymet pro,True,False,True,Zymut Bbo,0.5317730969852872
+P1295.jpg,Derolon,derolon,False,False,True,Derin,0.46212710738182067
+P1303.jpg,Tab. Naprosyn Plus,tab. naprosyn plus,True,False,False,Tu,0.1809060350060463
+P1321.jpg,cap. Maxpro,cap. maxpro,False,False,False,,0.0
+P1323.jpg,Tab. Don A,tab. don a,True,False,True,Im aoA,0.30676476905743283
+P1371.jpg,Tab. Cefotil plus,tab. cefotil plus,True,False,False,科,0.11623311042785645
+P1373.jpg,Biscor max,biscor max,False,False,False,Bsilt mop,0.505662202835083
+P1394.jpg,Calboral-Dx,calboral-dx,True,False,True,Ca,0.2994564101099968
+P1433.jpg,Nabumet,nabumet,False,False,True,Sa,0.20235896110534668
+P1446.jpg,Bisnen2.5,bisnen2.5,True,True,False,Ioier,0.15224822908639907
+P1455.jpg,ubicore E,ubicore e,True,False,False,yhin,0.4689955711364746
+P1467.jpg,Deflacort,deflacort,False,False,False,Deftaoy,0.5687877855130604
+P1471.jpg,Rohie,rohie,True,False,False,12stip,0.7229227473338445
+P1495.jpg,Calboral Dx,calboral dx,False,False,True,Gasol,0.30040464997291566
+P1499.jpg,Tnplwpln,tnplwpln,True,False,False,h,0.2445201426744461
+P1506.jpg,Flexinor,flexinor,True,False,False,Hexi,0.486100934445858
+P1518.jpg,Etorix,etorix,False,False,False,thorix,0.7496377229690552
+P1524.jpg,Calboral D,calboral d,False,False,True,Galel,0.4074758902192116
+P1536.jpg,Gabastar,gabastar,True,False,False,Grlhalhr,0.2880026549100876
+P1556.jpg,Nitrocontive,nitrocontive,True,False,False,Minroie,0.2943136032138552
+P1571.jpg,Nexemig,nexemig,True,False,False,Aa,0.20312348008155823
+P1602.jpg,Escilex,escilex,False,False,False,Erlley,0.6363132347663244
+P1612.jpg,TAB. BEKLO,tab. beklo,False,False,False,m ELD,0.3414645294348399
+P1654.jpg,Acliz Plus,acliz plus,True,False,False,40,0.5622901618480682
+P1688.jpg,Empofi,empofi,False,False,False,Ernpet,0.3130774373809497
+P1781.jpg,Dexter,dexter,False,False,False,Desfe,0.6257758617401123
+P1831.jpg,Zymef,zymef,False,False,True,2pm,0.2577906722823779
+P1862.jpg,Asynta,asynta,False,False,False,Asyh,0.46704164147377014
+P1876.jpg,Dexter,dexter,False,False,False,Deri,0.6386318951845169
+P1888.jpg,Nexum,nexum,False,False,False,Neww,0.6532299183309078
+P1894.jpg,Bilan,bilan,False,False,False,Bbhan,0.5720034718513489
+P1904.jpg,Empofi,empofi,False,False,False,Eutft,0.38263826370239257
+P1923.jpg,Paloxi,paloxi,False,False,False,Si,0.1456473469734192
+P1964.jpg,Radiflex Plus,radiflex plus,True,False,False,Gi,0.1720687635242939
+P1980.jpg,Delfmz,delfmz,False,False,True,Deihe,0.4868689477443695
+P2006.jpg,Nexum mups 20,nexum mups 20,False,True,False,Noge no,0.3276443545307432
+P2035.jpg,Napa extra,napa extra,False,False,False,Nk byh,0.5074082960685095
+P2038.jpg,Nexum,nexum,False,False,False,Ncw/,0.6980384811758995
+P2063.jpg,Hepeximin,hepeximin,True,False,False,Hhpyi,0.36119498014450074
+P2067.jpg,Arth A max,arth a max,False,False,True,价,0.0757526159286499
+P2135.jpg,Flv,flv,True,False,False,PlI,0.593756635983785
+P2138.jpg,Merdir,merdir,True,False,True,Mundin,0.7870123088359833
+P2184.jpg,N-MAX,n-max,False,False,False,",N-Mx",0.7040480196475982
+P2297.jpg,Anitip,anitip,False,False,True,Anihp,0.6906971275806427
+P2340.jpg,Calcor-D,calcor-d,False,False,True,Cdeo-,0.3048909604549408
+P2348.jpg,Motigut,motigut,False,False,False,Mohgt,0.5885720789432526
+P2376.jpg,Trocar SR,trocar sr,True,False,False,Tout se!,0.4861146118491888
+P2417.jpg,Cefaclav,cefaclav,False,False,True,eheae,0.20156266391277314
+P2426.jpg,Fasopen,fasopen,True,False,True,Funp,0.38484785705804825
+P2431.jpg,Clonapex,clonapex,False,False,False,Ch,0.517230823636055
+P2453.jpg,Nitro-SR,nitro-sr,True,False,False,Nim-B,0.3153450608253479
+P2454.jpg,Rosetor,rosetor,True,False,False,Ructh,0.5288621604442596
+P2471.jpg,Rexrisx-SR,rexrisx-sr,True,False,False,Rrnis,0.27681194245815277
+P2480.jpg,Bilfast,bilfast,False,False,True,Bi,0.5523656606674194
+P2485.jpg,Doxicap,doxicap,False,False,True,Diag,0.28973573818802834
+P2493.jpg,Neuro-B,neuro-b,False,False,True,Neun,0.7905772477388382
+P2494.jpg,Lelox,lelox,True,False,False,Letor,0.5490861415863038
+P2514.jpg,PG,pg,False,False,False,PG!,0.9331450462341309
+P2537.jpg,Texit,texit,False,False,True,Te04,0.551082968711853
+P2568.jpg,Bilaxe,bilaxe,False,False,True,Bilaxe,0.6390209446350733
+P2578.jpg,Indo,indo,False,False,False,Tnd,0.7054652571678162
+P2605.jpg,Esotid,esotid,False,False,True,Elofd,0.679323697090149
+P2640.jpg,Napa One,napa one,False,False,False,Nyoe,0.21172259747982025
+P2689.jpg,Esoral,esoral,False,False,False,Er.orndl,0.507162619382143
+P2729.jpg,Roclav,roclav,False,False,False,RoclaV,0.8018391529719034
+P2764.jpg,Nexe,nexe,False,False,False,Nexe,0.8994905650615692
+P2782.jpg,Texit,texit,False,False,True,Tel,0.5331609944502512
+P2806.jpg,Fixgut,fixgut,False,False,False,Figuot,0.6196283251047134
+P2829.jpg,Clofenal,clofenal,False,False,False,chea,0.3481963947415352
+P2850.jpg,Algin,algin,False,False,True,: ALGIN,0.7619406368051257
+P2853.jpg,Tyclav,tyclav,False,False,False,,0.0
+P2863.jpg,Flugal,flugal,False,False,False,flugal !,0.7115595042705536
+P2921.jpg,Algin,algin,False,False,True,A1gro,0.6392891973257064
+P2950.jpg,Calboral D,calboral d,False,False,True,Cdtor,0.22308811247348787
+P2962.jpg,Neuro-B,neuro-b,False,False,True,Main,0.5146509185433388
+P2971.jpg,Rephaston,rephaston,True,False,False,Ropese,0.20928297191858292
+P2986.jpg,Neuro-B,neuro-b,False,False,True,Meurno-G,0.5748787987977266
+P2987.jpg,Amitip,amitip,False,False,True,Amip,0.7077488526701927
+P3007.jpg,Frulac,frulac,False,False,False,"""hulei'",0.466175126177924
+P3054.jpg,Don-A,don-a,False,False,True,Don (A,0.5262011289596558
+P3062.jpg,Anitip,anitip,False,False,True,AnHp,0.4471510834991932
+P3067.jpg,Calcor-D,calcor-d,False,False,True,Color-,0.7140631576379141
+P3069.jpg,Neuro-B,neuro-b,False,False,True,Neur-G,0.5959595789511999
+P3092.jpg,Fremit,fremit,True,False,False,Frenit,0.4797573486963908
+P3093.jpg,Nexum,nexum,False,False,False,Neum,0.8278016448020935
+P3095.jpg,Algin,algin,False,False,True,Algh,0.9083368182182312
+P3116.jpg,Lumona 10mg,lumona 10mg,True,True,False,AIm,0.1807281275590261
+P3122.jpg,Bislol,bislol,False,False,False,Bi slol,0.8580600789615086
+P3136.jpg,Bislol,bislol,False,False,False,B31o,0.6017965972423553
+P3160.jpg,Maxima,maxima,False,False,True,muxima,0.509388729929924
+P3188.jpg,Ceevit,ceevit,False,False,False,ceevit,0.6930950482686361
+P3201.jpg,Fexo,fexo,False,False,False,fLno,0.4346361383795738
+P3213.jpg,Cefaxine,cefaxine,True,False,False,Lepoie,0.16722099855542183
+P3249.jpg,Meropenem,meropenem,False,False,False,Nup,0.1482644329468409
+P3264.jpg,Anlin,anlin,True,False,True,Anin,0.6089061722159386
+P3270.jpg,Xinc B,xinc b,False,False,True,xine g,0.7090193629264832
+P3284.jpg,Ceftriaxone,ceftriaxone,False,False,False,CEFTRAO,0.44779848413808004
+P3381.jpg,Xinc B,xinc b,False,False,True,Xinc B,0.9161710838476816
+P3398.jpg,Meropenem,meropenem,False,False,False,Merr,0.38582251965999603
+P3420.jpg,Diabetic,diabetic,False,False,False,bibertie,0.5878091249614954
+P3440.jpg,Tab,tab,False,False,True,'Iab,0.7460164949297905
+P3464.jpg,tab.,tab.,False,False,True,Yah.,0.7725251168012619
+P3486.jpg,Edeloss,edeloss,True,False,False,Edelors,0.748398265668324
+P3495.jpg,Anadol,anadol,False,False,False,Ahade,0.28730895221233366
+P3497.jpg,Emistat,emistat,False,False,False,Enintai,0.6678520100457328
+P3500.jpg,Napa,napa,False,False,False,Napa,0.9889651983976364
+P3501.jpg,Inj.,inj.,False,False,True,Jnj.,0.899667501449585
+P3552.jpg,Emistat,emistat,False,False,False,Emitat!,0.6595935289348874
+P3590.jpg,Injection,injection,False,False,False,Sy,0.5793207585811615
+P3617.jpg,V-plex,v-plex,False,False,False,V-plex,0.6699555317560831
+P3734.jpg,Drop,drop,False,False,False,drop,0.908601775765419
+P3735.jpg,Nasal,nasal,False,False,False,Nasal,0.9328546762466431
+P3743.jpg,Norsol,norsol,False,False,False,Noune!.,0.6580127903393337
+P3746.jpg,Iracet,iracet,False,False,False,Jratet,0.7374649792909622
+P3749.jpg,Normal,normal,False,False,False,Norml,0.5402445256710052
+P3751.jpg,Ursocol,ursocol,False,False,False,U'roeol,0.40461631757872446
+P3754.jpg,Capsule,capsule,False,False,False,Cap,0.9467741847038269
+P3784.jpg,Syrup,syrup,False,False,False,Sy p,0.8172588795423508
+P3801.jpg,ERP,erp,True,False,True,P,0.4811613857746124
+P3832.jpg,Syrup,syrup,False,False,False,: SyP,0.6356072972218195
+P3875.jpg,Tablet,tablet,False,False,False,Tab .,0.9510677337646485
+P3916.jpg,Tablet,tablet,False,False,False,Tab.,0.7745865881443024
+P3917.jpg,Ketorolac,ketorolac,False,False,False,Lethnole,0.49632617458701134
+P3928.jpg,Omeprazole,omeprazole,False,False,False,Ormgci,0.306480310857296
+P3982.jpg,Injection,injection,False,False,False,Jyj.,0.7521847635507584
+P3987.jpg,Fenadin,fenadin,False,False,False,Fenadin,0.9146124039377485
+P4026.jpg,Levofloxacin,levofloxacin,False,False,False,Lioli,0.18767708539962769
+P4043.jpg,Ace,ace,False,False,False,ACL,0.7996077140172323
+P4044.jpg,Tablet,tablet,False,False,False,Tab,0.8939861257870992
+P4047.jpg,DDR,ddr,False,False,False,DDL,0.9570664962132772
+P4049.jpg,Brain.V,brain.v,False,False,False,Gnin,0.2820471301674843
+P4067.jpg,Ecosprin,ecosprin,False,False,False,Eeapio,0.2905809630950292
+P4082.jpg,Montelukast,montelukast,False,False,False,Nono,0.21055838465690613
+P4092.jpg,Omeprazole,omeprazole,False,False,False,Oop,0.36987239122390747
+P4103.jpg,Diet,diet,False,False,False,-Diel :,0.7067936445985522
+P4130.jpg,Napa,napa,False,False,False,Napa,0.9721570909023285
+P4161.jpg,Capsule,capsule,False,False,False,Y,0.3467816710472107
+P4185.jpg,Triject,triject,False,False,False,Tago,0.4750523492693901
+P4217.jpg,Diet,diet,False,False,False,Dret.,0.9348586678504944
+P4267.jpg,Omeprazole,omeprazole,False,False,False,Orefred,0.45686471462249756
+P4279.jpg,Tablet,tablet,False,False,False,Th.,0.43519850571950275
+P4298.jpg,Tablet,tablet,False,False,False,Tay.,0.6477534919977188
+P4299.jpg,Napa,napa,False,False,False,roapPa,0.6108250667651495
+P4305.jpg,Normal,normal,False,False,False,Normd,0.6926177442073822
+P4332.jpg,Ketorolac,ketorolac,False,False,False,ketordo,0.30474451397146496
+P4365.jpg,Normal,normal,False,False,False,Norm!,0.6969068348407745
+P4372.jpg,Injection,injection,False,False,False,Inj,0.4995216528574626
+P4409.jpg,Injection,injection,False,False,False,"Ird,",0.7752952426671982
+P4436.jpg,Ceftriaxone,ceftriaxone,False,False,False,efh,0.22961208721001944
+P4553.jpg,tab,tab,False,False,True,Tab,0.794732133547465
+P4562.jpg,avolac,avolac,False,False,False,AvolM,0.7477522134780884
+P4570.jpg,cefazid,cefazid,True,False,False,Cfaid,0.807024621963501
+P4596.jpg,abasaglar,abasaglar,False,False,False,Alecag,0.2273400475581487
+P4608.jpg,nalbun,nalbun,False,False,False,Nalhun2,0.6547972283193043
+P4632.jpg,inj,inj,False,False,True,Ing,0.6656344135602316
+P4678.jpg,p/c,p/c,False,False,False,P/C,0.7488303383191427
+P4682.jpg,coral cal d,coral cal d,True,False,False,Chalal,0.6127381970485052
+P4707.jpg,nalbun 2,nalbun 2,False,True,True,Nalbun.&,0.6742760501801968
+P4727.jpg,ceevit,ceevit,False,False,False,Cenil,0.45085769295692446
+P4744.jpg,megaba,megaba,True,False,False,Hegaba,0.7891795088847479
+P4824.jpg,omeprazole,omeprazole,False,False,False,Omprane,0.4038506661142622
+P4857.jpg,napa,napa,False,False,False,Ncpa,0.7637661173939705
+P4970.jpg,emistat,emistat,False,False,False,Emit,0.6742305979132652
+P5036.jpg,don-a,don-a,False,False,True,Do0-F,0.5052635818719864
+P5054.jpg,monfast,monfast,False,False,False,Wonpet,0.27889274309078854
+P5075.jpg,flux,flux,False,False,False,Flux,0.8712344914674759
+P5100.jpg,cbc,cbc,False,False,False,CbC,0.5373567839463552
+P5122.jpg,torax,torax,False,False,True,Toriax,0.5232370644807816
+P5206.jpg,cabretol,cabretol,True,False,False,Cobgtedl,0.3897352907806635
+P5240.jpg,voltalin,voltalin,False,False,False,Whi,0.28644999365011853
+P5255.jpg,nexe,nexe,False,False,False,Nexe,0.8851371854543686
+P5263.jpg,ratinol,ratinol,False,False,True,Rathnf,0.6162512501080831
+P5265.jpg,clonapex,clonapex,False,False,False,Tri,0.16261441260576248
+P5271.jpg,nexe mups,nexe mups,False,False,True,Mepeo,0.492632320523262
+P5278.jpg,metro,metro,False,False,False,metno,0.777334201335907
+P5292.jpg,montelon,montelon,True,False,True,Meoiel,0.25286343445380527
+P5299.jpg,torax,torax,False,False,True,ToxuK,0.628648430109024
+P5317.jpg,moxigram,moxigram,False,False,False,Aoigo,0.2320222169160843
+P5319.jpg,fexo,fexo,False,False,False,fero,0.8798613995313644
+P5348.jpg,nexe,nexe,False,False,False,MNeve,0.667164558172226
+P5357.jpg,texit,texit,False,False,True,Teoit,0.5744818031787873
+P5358.jpg,ostocal,ostocal,False,False,False,Ostfoce,0.437127343245915
+P5403.jpg,nexe mups,nexe mups,False,False,True,SamnMp,0.19704840208093324
+P5428.jpg,calboral,calboral,False,False,False,Calbhrad,0.4048648029565811
+P5436.jpg,ceevit,ceevit,False,False,False,CeLit,0.5380122989416123
+P5439.jpg,clonapex,clonapex,False,False,False,Croee,0.3274370014667511
+P5440.jpg,voltalin,voltalin,False,False,False,Volein,0.3883431578675906
+P5453.jpg,torax,torax,False,False,True,ToraK,0.640166437625885
+P5458.jpg,clonapex,clonapex,False,False,False,Cipe,0.3536989688873291
+P5478.jpg,loba-g,loba-g,False,False,False,LO,0.7409210205078125
+P5515.jpg,voltalin,voltalin,False,False,False,Vihain,0.3504902794957161
+P5522.jpg,torax,torax,False,False,True,Toxil,0.5535483241081238
+P5534.jpg,ratinol,ratinol,False,False,True,Rtrot,0.2602477461099625

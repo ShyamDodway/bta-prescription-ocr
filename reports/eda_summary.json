@@ -1,0 +1,470 @@
+{
+  "num_rows": 4445,
+  "num_duplicate_filenames": 0,
+  "missing_on_disk": [],
+  "num_missing_on_disk": 0,
+  "extra_on_disk": [],
+  "num_extra_on_disk": 0,
+  "num_bad_images": 0,
+  "bad_images": [],
+  "num_empty_labels": 0,
+  "num_leading_trailing_ws": 0,
+  "num_unique_raw_labels": 1318,
+  "num_unique_norm_labels": 1142,
+  "num_norm_labels_with_case_variants": 169,
+  "sample_case_variants": {
+    "a-flux": [
+      "A-Flux",
+      "A-flux"
+    ],
+    "abasaglar": [
+      "Abasaglar",
+      "abasaglar"
+    ],
+    "ace power": [
+      "Ace Power",
+      "Ace power"
+    ],
+    "actilac": [
+      "Actilac",
+      "actilac"
+    ],
+    "actrapid": [
+      "Actrapid",
+      "actrapid"
+    ],
+    "afix": [
+      "Afix",
+      "afix"
+    ],
+    "alcet": [
+      "Alcet",
+      "alcet"
+    ],
+    "algin": [
+      "Algin",
+      "algin"
+    ],
+    "ambrox": [
+      "Ambrox",
+      "ambrox"
+    ],
+    "amilin": [
+      "Amilin",
+      "amilin"
+    ],
+    "anadol": [
+      "Anadol",
+      "anadol"
+    ],
+    "antazol": [
+      "Antazol",
+      "antazol"
+    ],
+    "arlin": [
+      "Arlin",
+      "arlin"
+    ],
+    "arth a max": [
+      "Arth A Max",
+      "Arth A max"
+    ],
+    "ascoson": [
+      "Ascoson",
+      "ascoson"
+    ]
+  },
+  "filename_prefixes": {
+    "P": 4445
+  },
+  "filename_num_min": 1116.0,
+  "filename_num_max": 5578.0,
+  "same_label_as_prev_num": 82,
+  "expected_random_same_label": 30.03,
+  "freq_buckets": {
+    "count_eq_1": 683,
+    "count_eq_2": 156,
+    "count_3_to_5": 150,
+    "count_6_to_10": 77,
+    "count_11_to_50": 64,
+    "count_gt_50": 12
+  },
+  "top_25_labels": {
+    "tablet": 134,
+    "napa": 133,
+    "omeprazole": 102,
+    "diet": 95,
+    "nexe": 85,
+    "voltalin": 79,
+    "injection": 69,
+    "neuro-b": 67,
+    "emistat": 67,
+    "dexter": 62,
+    "algin": 62,
+    "ceftriaxone": 54,
+    "xinc b": 49,
+    "ceevit": 49,
+    "rolac": 47,
+    "capsule": 39,
+    "calcor-d": 37,
+    "texit": 37,
+    "histacin": 35,
+    "neuroxen": 34,
+    "nexum": 33,
+    "tab": 33,
+    "syrup": 33,
+    "normal": 33,
+    "torax": 30
+  },
+  "has_digit_rows": 159,
+  "has_space_rows": 575,
+  "has_punct_rows": 441,
+  "non_ascii_chars": [],
+  "char_counts": {
+    "e": 2912,
+    "a": 2609,
+    "o": 2261,
+    "i": 2153,
+    "l": 2094,
+    "n": 1772,
+    "t": 1665,
+    "r": 1513,
+    "x": 1145,
+    "c": 984,
+    "p": 926,
+    "m": 899,
+    "u": 812,
+    "s": 790,
+    " ": 604,
+    "b": 563,
+    "N": 490,
+    "f": 462,
+    "D": 437,
+    "d": 421,
+    "C": 408,
+    "v": 327,
+    "-": 317,
+    "T": 314,
+    "A": 298,
+    "g": 230,
+    "B": 223,
+    "F": 223,
+    "z": 217,
+    "R": 205,
+    "M": 197,
+    "E": 190,
+    "y": 188,
+    "O": 152,
+    "P": 132,
+    "V": 123,
+    "S": 122,
+    "h": 120,
+    ".": 117,
+    "j": 112,
+    "I": 108,
+    "0": 77,
+    "L": 62,
+    "G": 57,
+    "X": 55,
+    "5": 54,
+    "2": 47,
+    "1": 43,
+    "w": 39,
+    "Z": 38,
+    "k": 36,
+    "H": 33,
+    "K": 30,
+    "U": 18,
+    "6": 16,
+    "/": 10,
+    "q": 9,
+    "%": 9,
+    "3": 8,
+    "Q": 5,
+    ":": 4,
+    "4": 3,
+    "W": 2,
+    "J": 2,
+    "7": 1,
+    "Y": 1,
+    "(": 1,
+    ")": 1,
+    "8": 1
+  },
+  "label_len_stats": {
+    "min": 2,
+    "p50": 7.0,
+    "p95": 11.0,
+    "max": 20,
+    "mean": 6.86
+  },
+  "image_modes": {
+    "RGB": 4445
+  },
+  "image_width_stats": {
+    "min": 512,
+    "p10": 512.0,
+    "p50": 512.0,
+    "p90": 512.0,
+    "max": 512
+  },
+  "image_height_stats": {
+    "min": 512,
+    "p10": 512.0,
+    "p50": 512.0,
+    "p90": 512.0,
+    "max": 512
+  },
+  "aspect_ratio_stats": {
+    "min": 1.0,
+    "p50": 1.0,
+    "p90": 1.0,
+    "max": 1.0
+  },
+  "lexicon_lasa_dist1_count": 181,
+  "lexicon_lasa_dist2_count": 616,
+  "sample_lasa_dist1_pairs": [
+    [
+      "afix",
+      "alix"
+    ],
+    [
+      "afrin",
+      "alrin"
+    ],
+    [
+      "alcef",
+      "alcet"
+    ],
+    [
+      "algin",
+      "alrin"
+    ],
+    [
+      "amdocal",
+      "amdoral"
+    ],
+    [
+      "amitip",
+      "anitip"
+    ],
+    [
+      "anlin",
+      "arlin"
+    ],
+    [
+      "anlin",
+      "atlin"
+    ],
+    [
+      "ansef",
+      "anset"
+    ],
+    [
+      "antazol",
+      "autazol"
+    ],
+    [
+      "aristovit -b",
+      "aristovit-b"
+    ],
+    [
+      "arlin",
+      "atlin"
+    ],
+    [
+      "aropen",
+      "faropen"
+    ],
+    [
+      "arth a max",
+      "arth-a max"
+    ],
+    [
+      "axim",
+      "ayim"
+    ],
+    [
+      "azinel",
+      "azinil"
+    ],
+    [
+      "baemax",
+      "barmax"
+    ],
+    [
+      "baemax",
+      "baumax"
+    ],
+    [
+      "barmax",
+      "baumax"
+    ],
+    [
+      "bicozin",
+      "bilozin"
+    ],
+    [
+      "bilaxe",
+      "biloxe"
+    ],
+    [
+      "bilfast",
+      "bilfastl"
+    ],
+    [
+      "bron gel",
+      "bron gvel"
+    ],
+    [
+      "calboral d",
+      "calboral dx"
+    ],
+    [
+      "calboral d",
+      "calboral-d"
+    ],
+    [
+      "calboral dx",
+      "calboral-dx"
+    ],
+    [
+      "calboral-d",
+      "calboral-dx"
+    ],
+    [
+      "calcor-d",
+      "calcor-dx"
+    ],
+    [
+      "cap",
+      "cap."
+    ],
+    [
+      "cap",
+      "crp"
+    ]
+  ],
+  "sample_lasa_dist2_pairs": [
+    [
+      "a-flux",
+      "flux"
+    ],
+    [
+      "ace",
+      "alcef"
+    ],
+    [
+      "ace",
+      "alcet"
+    ],
+    [
+      "ace",
+      "ecg"
+    ],
+    [
+      "ace",
+      "nacl"
+    ],
+    [
+      "ace",
+      "ocef"
+    ],
+    [
+      "ace",
+      "pase"
+    ],
+    [
+      "ace",
+      "rabe"
+    ],
+    [
+      "acron",
+      "afrin"
+    ],
+    [
+      "acron",
+      "alrin"
+    ],
+    [
+      "acron",
+      "axon"
+    ],
+    [
+      "afix",
+      "afrin"
+    ],
+    [
+      "afix",
+      "alafix"
+    ],
+    [
+      "afix",
+      "axim"
+    ],
+    [
+      "afix",
+      "ayim"
+    ],
+    [
+      "afix",
+      "lasix"
+    ],
+    [
+      "afrin",
+      "algin"
+    ],
+    [
+      "afrin",
+      "anlin"
+    ],
+    [
+      "afrin",
+      "arlin"
+    ],
+    [
+      "afrin",
+      "atlin"
+    ],
+    [
+      "afrin",
+      "maxrin"
+    ],
+    [
+      "afrin",
+      "ofran"
+    ],
+    [
+      "alafix",
+      "alix"
+    ],
+    [
+      "alafix",
+      "lasix"
+    ],
+    [
+      "alatrol",
+      "alolrol"
+    ],
+    [
+      "albumin",
+      "albutein"
+    ],
+    [
+      "alcef",
+      "ansef"
+    ],
+    [
+      "alcef",
+      "clacef"
+    ],
+    [
+      "alcef",
+      "ocef"
+    ],
+    [
+      "alcet",
+      "alect"
+    ]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "tag": "trocr_small_hw__crop_unstretch_x1.8",
+  "split": "val_200",
+  "preprocess": "crop_unstretch",
+  "aspect_boost": 1.8,
+  "meta": {
+    "model_family": "TrOCR (ViT/DeiT + Seq2Seq Transformer)",
+    "model_id": "microsoft/trocr-small-handwritten",
+    "num_beams": 1,
+    "approx_params": "61.6M",
+    "elapsed_s": 204.44,
+    "ms_per_img": 1022.2,
+    "peak_rss_mb": 255.4
+  },
+  "metrics_raw": {
+    "n_samples": 200,
+    "exact_match_norm": 0.04,
+    "exact_match_raw": 0.015,
+    "cer": 0.7024,
+    "mean_norm_edit_sim": 0.4921,
+    "wrong_real_med_rate": 0.01,
+    "oov_misspelling_rate": 0.95,
+    "abstain_rate": 0.0,
+    "coverage": 1.0,
+    "selective_accuracy": 0.04,
+    "dangerous_share_of_errors": 0.0104,
+    "dose_swap_rate": 0.01,
+    "safe_catch_rate": 0.99,
+    "safety_cost_per_sample": 1.05,
+    "safety_cost_no_dose_extra": 1.05,
+    "count_exact": 8,
+    "count_oov": 190,
+    "count_abstain": 0,
+    "count_wrong_real_med": 2,
+    "count_dose_swaps": 2,
+    "safety_cost_lambda_1": 0.96,
+    "safety_cost_lambda_2": 0.97,
+    "safety_cost_lambda_5": 1.0,
+    "safety_cost_lambda_10": 1.05,
+    "safety_cost_lambda_20": 1.15
+  }
+}

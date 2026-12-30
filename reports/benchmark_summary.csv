@@ -1,0 +1,9 @@
+tag,split,model_family,params,ms_per_img,peak_rss_mb,exact_match_norm,exact_match_raw,cer,mean_norm_edit_sim,wrong_real_med_rate,oov_misspelling_rate,dose_swap_rate,dangerous_share_of_errors,safety_cost_per_sample,safety_cost_lambda_2,safety_cost_lambda_5,safety_cost_lambda_10,safety_cost_lambda_20
+rapidocr_rec__crop_unstretch_x2.4,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),79.3,151.9,0.095,0.045,0.4249,0.5948,0.005,0.9,0.01,0.0055,0.95,0.91,0.925,0.95,1.0
+trocr_small_printed__crop_unstretch_x1.8,val_200,TrOCR (ViT/DeiT + Seq2Seq Transformer),61.6M,885.4,314.9,0.075,0.0,0.5064,0.5318,0.005,0.92,0.0,0.0054,0.97,0.93,0.945,0.97,1.02
+rapidocr_rec__crop_unstretch_x3.0,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),116.9,85.1,0.11,0.045,0.4471,0.5633,0.01,0.875,0.0,0.0113,0.979,0.899,0.929,0.979,1.079
+trocr_small_hw__crop_unstretch_x1.8,val_200,TrOCR (ViT/DeiT + Seq2Seq Transformer),61.6M,1022.2,255.4,0.04,0.015,0.7024,0.4921,0.01,0.95,0.01,0.0104,1.05,0.97,1.0,1.05,1.15
+rapidocr_det_rec__raw,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),917.5,48.4,0.07,0.03,0.6166,0.4403,0.02,0.625,0.005,0.031,1.053,0.893,0.953,1.053,1.253
+rapidocr_rec__crop_pad,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),78.5,141.4,0.08,0.04,0.5801,0.4758,0.02,0.89,0.01,0.022,1.098,0.938,0.998,1.098,1.298
+rapidocr_rec__raw,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),89.4,93.6,0.03,0.015,0.7167,0.3349,0.02,0.91,0.0,0.0215,1.142,0.982,1.042,1.142,1.342
+rapidocr_rec__crop_unstretch_x1.8,val_200,PP-OCRv4 (RapidOCR ONNX),~10-15M (det+rec) / ~8M (rec),72.1,102.7,0.12,0.055,0.4263,0.6092,0.03,0.845,0.005,0.0343,1.149,0.909,0.999,1.149,1.449

@@ -1,0 +1,10 @@
+# Do NOT commit virtual environments, unused models, or the private assessment dataset!
+.venv/
+__pycache__/
+*.pyc
+data/
+models/trocr-small-handwritten/
+reports/eda_samples.png
+reports/smoke_test/
+.DS_Store
+Thumbs.db

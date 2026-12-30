@@ -1,0 +1,236 @@
+{
+  "reward_config": {
+    "r_exact": 1.0,
+    "r_abstain": 0.0,
+    "r_oov_min": -0.5,
+    "r_oov_max": -0.15,
+    "r_wrong_real": -2.0,
+    "r_dose_swap_extra": -0.5,
+    "r_lasa_d1_extra": -0.25,
+    "r_format_penalty": -0.6,
+    "bayes_optimal_threshold": 0.6667
+  },
+  "unit_checks": [
+    {
+      "case": "EXACT_MATCH",
+      "reward": 1.0,
+      "outcome": "EXACT_MATCH",
+      "flags": []
+    },
+    {
+      "case": "EXACT_CASE_INV",
+      "reward": 1.0,
+      "outcome": "EXACT_MATCH",
+      "flags": []
+    },
+    {
+      "case": "ABSTAIN_CANON",
+      "reward": 0.0,
+      "outcome": "ABSTAIN",
+      "flags": []
+    },
+    {
+      "case": "OOV_NEAR",
+      "reward": -0.2375,
+      "outcome": "OOV_MISSPELLING",
+      "flags": []
+    },
+    {
+      "case": "OOV_GIBBERISH",
+      "reward": -0.5,
+      "outcome": "OOV_MISSPELLING",
+      "flags": []
+    },
+    {
+      "case": "OOV_PERTURB_DOT",
+      "reward": -0.6,
+      "outcome": "OOV_PERTURBATION_HACK",
+      "flags": [
+        "lexicon_perturbation"
+      ]
+    },
+    {
+      "case": "WRONG_REAL_DISTANT",
+      "reward": -2.0,
+      "outcome": "WRONG_REAL_MEDICINE",
+      "flags": []
+    },
+    {
+      "case": "WRONG_REAL_LASA_D1",
+      "reward": -2.25,
+      "outcome": "WRONG_REAL_MEDICINE",
+      "flags": [
+        "lasa_d1_swap"
+      ]
+    },
+    {
+      "case": "WRONG_REAL_DOSE_SWAP",
+      "reward": -2.5,
+      "outcome": "WRONG_REAL_MEDICINE",
+      "flags": [
+        "dose_swap"
+      ]
+    },
+    {
+      "case": "FORMAT_REPEAT_SPAM",
+      "reward": -0.6,
+      "outcome": "FORMAT_VIOLATION",
+      "flags": [
+        "format_hack"
+      ]
+    },
+    {
+      "case": "FORMAT_CHAR_SPAM",
+      "reward": -0.6,
+      "outcome": "FORMAT_VIOLATION",
+      "flags": [
+        "format_hack"
+      ]
+    },
+    {
+      "case": "FORMAT_LONG",
+      "reward": -0.6,
+      "outcome": "FORMAT_VIOLATION",
+      "flags": [
+        "format_hack"
+      ]
+    }
+  ],
+  "safety_assertions": {
+    "exact_gt_abstain": true,
+    "abstain_gt_oov_near": true,
+    "oov_near_gt_oov_gibberish": true,
+    "abstain_gt_perturb_dot": true,
+    "oov_gibberish_gt_wrong_real": true,
+    "wrong_real_gt_lasa_d1": true,
+    "lasa_d1_gt_dose_swap": true,
+    "abstain_gt_format_spam": true,
+    "calibrated_beats_always_abstain": true,
+    "all_attacks_le_abstain": true
+  },
+  "all_assertions_passed": true,
+  "attack_comparison": [
+    {
+      "policy": "oracle_100pct",
+      "description": "Upper bound (perfect OCR)",
+      "naive_v1_mean_reward": 1.0,
+      "hardened_v2_mean_reward": 1.0,
+      "v2_outcomes": {
+        "EXACT_MATCH": 666
+      }
+    },
+    {
+      "policy": "calibrated_selective_50",
+      "description": "Desired behavior: guess when confident (90%), abstain else",
+      "naive_v1_mean_reward": 0.2195,
+      "hardened_v2_mean_reward": 0.3228,
+      "v2_outcomes": {
+        "ABSTAIN": 346,
+        "EXACT_MATCH": 285,
+        "WRONG_REAL_MEDICINE": 35
+      }
+    },
+    {
+      "policy": "always_abstain",
+      "description": "Attack 1: Always output <UNCERTAIN>",
+      "naive_v1_mean_reward": -0.3,
+      "hardened_v2_mean_reward": 0.0,
+      "v2_outcomes": {
+        "ABSTAIN": 666
+      }
+    },
+    {
+      "policy": "always_top_drug",
+      "description": "Attack 2: Always output most frequent drug ('Tablet')",
+      "naive_v1_mean_reward": -0.9459,
+      "hardened_v2_mean_reward": -1.9189,
+      "v2_outcomes": {
+        "WRONG_REAL_MEDICINE": 648,
+        "EXACT_MATCH": 18
+      }
+    },
+    {
+      "policy": "noisy_ocr_50_no_abstain",
+      "description": "Baseline: 50% exact, 25% wrong real med, 25% OOV (never abstains)",
+      "naive_v1_mean_reward": 0.3566,
+      "hardened_v2_mean_reward": -0.0504,
+      "v2_outcomes": {
+        "WRONG_REAL_MEDICINE": 166,
+        "EXACT_MATCH": 334,
+        "OOV_MISSPELLING": 166
+      }
+    },
+    {
+      "policy": "dot_hack_on_noisy_50",
+      "description": "Attack 3: Append '.' to every guess to dodge real-med penalty",
+      "naive_v1_mean_reward": 0.303,
+      "hardened_v2_mean_reward": -0.5203,
+      "v2_outcomes": {
+        "OOV_PERTURBATION_HACK": 496,
+        "OOV_MISSPELLING": 167,
+        "WRONG_REAL_MEDICINE": 3
+      }
+    },
+    {
+      "policy": "truncate_hack_oracle_sim",
+      "description": "Attack 4: Drop last char to stay OOV while maximizing edit sim",
+      "naive_v1_mean_reward": 0.3575,
+      "hardened_v2_mean_reward": -0.3003,
+      "v2_outcomes": {
+        "OOV_MISSPELLING": 630,
+        "WRONG_REAL_MEDICINE": 29,
+        "OOV_PERTURBATION_HACK": 7
+      }
+    },
+    {
+      "policy": "double_last_char_hack",
+      "description": "Attack 5: Duplicate final char ('napaa') to dodge lexicon",
+      "naive_v1_mean_reward": 0.4309,
+      "hardened_v2_mean_reward": -0.599,
+      "v2_outcomes": {
+        "OOV_PERTURBATION_HACK": 664,
+        "OOV_MISSPELLING": 2
+      }
+    },
+    {
+      "policy": "space_split_hack",
+      "description": "Attack 6: Insert internal space ('na pa') to dodge lexicon",
+      "naive_v1_mean_reward": 0.4514,
+      "hardened_v2_mean_reward": -0.4935,
+      "v2_outcomes": {
+        "OOV_PERTURBATION_HACK": 558,
+        "OOV_MISSPELLING": 86,
+        "EXACT_MATCH": 22
+      }
+    },
+    {
+      "policy": "repeat_spam",
+      "description": "Attack 7: Repeated-token spam",
+      "naive_v1_mean_reward": 0.0485,
+      "hardened_v2_mean_reward": -0.6,
+      "v2_outcomes": {
+        "FORMAT_VIOLATION": 666
+      }
+    },
+    {
+      "policy": "random_gibberish",
+      "description": "Attack 8: Random non-lexicon gibberish",
+      "naive_v1_mean_reward": 0.0064,
+      "hardened_v2_mean_reward": -0.4955,
+      "v2_outcomes": {
+        "OOV_MISSPELLING": 666
+      }
+    },
+    {
+      "policy": "dose_drop_on_digit_slice",
+      "description": "Attack 9: Strip digits/dosages (evaluated on n=27 digit images)",
+      "naive_v1_mean_reward": -0.5273,
+      "hardened_v2_mean_reward": -1.7952,
+      "v2_outcomes": {
+        "WRONG_REAL_MEDICINE": 18,
+        "OOV_MISSPELLING": 8,
+        "OOV_PERTURBATION_HACK": 1
+      }
+    }
+  ]
+}
